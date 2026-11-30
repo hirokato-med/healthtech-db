@@ -111446,21 +111446,46 @@
     "company": "株式会社QLife",
     "companyId": "1010901019228",
     "category": "pharma-marketing-support",
-    "description": "便通の悩みを持つ人向けに、EAファーマと共同開発したLINE公式アカウントで、毎日のお通じや運動、食事、服薬を記録できるサービス。",
+    "description": "便通の悩みを持つ人向けに、EAファーマと共同開発したLINE公式アカウントで、毎日のお通じや運動、食事、服薬を記録できたサービス。2026年11月29日に提供を終えた。",
     "hp": "https://www.qlife.co.jp/services",
     "startedYear": null,
-    "status": "提供中",
+    "status": "終了",
     "sources": [
-      "https://www.qlife.co.jp/services"
+      "https://www.qlife.co.jp/services",
+      "https://www.e-ben.jp/useful/e-ben-note"
     ],
     "type": "patient-support-awareness",
     "updatedAt": "2026-11",
-    "milestones": [],
+    "milestones": [
+      {
+        "date": "2026-11-29",
+        "text": "告知どおりサービスを終了（製品ページは一覧へ転送）",
+        "source": "https://www.e-ben.jp/useful/e-ben-note"
+      }
+    ],
     "plannedEnd": {
       "kind": "終了",
       "date": "2026-11-29",
       "note": "2026年11月29日をもってサービス終了と告知",
-      "source": "https://www.qlife.co.jp/services"
+      "source": "https://www.qlife.co.jp/services",
+      "confirmedAt": "2026-11-30",
+      "confirmNote": "告知どおりの日付。2026-11-30 に製品ページ（e-ben.jp/useful/e-ben-note）がお役立ち情報の一覧へ転送されるようになったことを確かめた（終了を告げる新しい告知は見つからない）"
+    },
+    "endedAt": "2026-11-29",
+    "after": {
+      "event": "提供を終了",
+      "fate": "提供終了",
+      "asOf": "2026-11"
+    },
+    "endReasons": [
+      "unknown"
+    ],
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "理由を確認できていない",
+      "interpretation": "なし"
     }
   },
   {
