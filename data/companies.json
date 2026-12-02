@@ -23978,7 +23978,7 @@
       "mental-health"
     ],
     "categoryLabel": "メンタルヘルス",
-    "description": "オンラインでの悩み相談\n株式会社Normalから株式会社リミーとして独立",
+    "description": "臨床心理士などの専門家に、Web・LINEから匿名で相談できるオンライン相談サービス「Reme（リミー）」を運営する。",
     "prefecture": "東京都",
     "foundedYear": 2015,
     "address": "東京都渋谷区円山町５番５号Ｎａｖｉ渋谷Ｖ３階",
@@ -23989,7 +23989,7 @@
     "representatives": [
       "近藤雄太郎"
     ],
-    "exit": "活動停止",
+    "exit": "未上場",
     "parentCompany": "株式会社Normal",
     "relatedCompanies": [],
     "corporateNumber": "5011001136208",
@@ -24004,13 +24004,11 @@
       "https://reme-nomal.com/",
       "https://www.value-press.com/pressrelease/171342",
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011001136208",
-      "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5011001136208"
+      "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5011001136208",
+      "https://lp-reme.com/"
     ],
-    "updatedAt": "2026-10",
-    "previousExit": "未上場",
-    "ended": {
-      "note": "匿名オンライン相談サービス「Reme」の運営会社とされる。公式サイト（reme-nomal.com）のドメインは2026年4月にも更新されているが、海外からは403エラーで内容を確認できない。厚生年金の適用事業所の登録はなく、2016年のリリースより後の活動を示す公開情報は見つからない。"
-    }
+    "updatedAt": "2026-12",
+    "previousExit": "未上場"
   },
   {
     "id": "9010001172688",
@@ -108502,7 +108500,7 @@
       "medical-dx"
     ],
     "categoryLabel": "医療機関DX",
-    "description": "診療の予約・混雑状況をリアルタイムで確認できるサービスを手がけたとされる（一覧メモ）",
+    "description": "診療所の予約・順番待ちを管理し、患者が混雑状況をリアルタイムで見られるアプリ「Yadorigi」を2015年に公開した。のちにサード株式会社へ商号変更し、2023年に清算結了。",
     "prefecture": "東京都",
     "foundedYear": 2014,
     "address": "",
@@ -108517,9 +108515,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010401111920"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010401111920",
+      "https://resemom.jp/release/prtimes/20151215/16290.html"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2023-05",
       "note": "2017-12 サード株式会社へ商号変更、2023-05-11 清算結了。理由の発表は確認できず"
@@ -108528,12 +108527,12 @@
   {
     "id": "7140001027807",
     "name": "株式会社jMAX",
-    "hp": "https://jmax.co.jp/",
+    "hp": "",
     "categories": [
       "medical-device"
     ],
     "categoryLabel": "医療機器",
-    "description": "歩行改善のための健康靴・健康器具・リハビリ用品を手がける（一覧メモ）",
+    "description": "",
     "prefecture": "兵庫県",
     "foundedYear": 2007,
     "address": "兵庫県神戸市須磨区鷹取町2丁目1番5号",
@@ -108550,7 +108549,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7140001027807"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "logo": {
       "file": "/logos/7140001027807.png",
       "kind": "header",
@@ -108667,7 +108666,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "脳梗塞治療などの医療サービス・治療法の研究開発を掲げる（一覧メモ）",
+    "description": "脳梗塞治療薬「NCS-01」の研究開発を手がけていたバイオベンチャー。2021年に第三者割当増資で5億円を調達した。",
     "prefecture": "東京都",
     "foundedYear": 2004,
     "address": "東京都港区虎ノ門4丁目3番1号城山トラストタワー",
@@ -108684,7 +108683,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010401055991"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -108828,14 +108827,14 @@
       "medical-image"
     ],
     "categoryLabel": "医療画像",
-    "description": "医療画像の診断支援・ビューワ・遠隔読影システムを手がける（一覧メモ）",
+    "description": "横浜国立大学の研究室から技術移転を受けて2004年に設立された大学発ベンチャー。PET/CT・MRI向けの医用画像ビューワ「RI View」など、画像診断支援のソフトを手がける。",
     "prefecture": "神奈川県",
     "foundedYear": 2004,
     "address": "神奈川県横浜市鶴見区鶴見中央4丁目34-26NICハイム鶴見千代田ビル407号室",
     "employees": "",
     "founders": [],
     "representatives": [],
-    "exit": "活動停止",
+    "exit": "未上場",
     "parentCompany": "",
     "relatedCompanies": [],
     "corporateNumber": "7020001043056",
@@ -108843,9 +108842,12 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7020001043056"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7020001043056",
+      "https://www.ipros.com/en/company/detail/2115190/",
+      "https://www.ipros.com/en/product/detail/2001435944/",
+      "https://www.realmedialab.com/"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -108857,7 +108859,7 @@
       "simple-inspection"
     ],
     "categoryLabel": "簡易検査",
-    "description": "嗅覚に優れた線虫で尿のにおいからがんを検査する技術の事業化をめざした（一覧メモ）",
+    "description": "線虫が尿のにおいでがんを見分ける九州大学の研究成果をもとに、検査技術「n-nose」の実用化をめざして設立された大学発ベンチャー。2018年に株式会社Hinacottへ商号変更した。",
     "prefecture": "東京都",
     "foundedYear": 2015,
     "address": "東京都世田谷区宮坂3丁目2番13-202号",
@@ -108872,9 +108874,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2290001071729"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2290001071729",
+      "https://news.mynavi.jp/article/20160404-smartcelegans"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2018-11",
       "note": "2018-11-22 株式会社Hinacottへ商号変更（法人は存続）。線虫がん検査の事業継続は確認できず"
@@ -108888,7 +108891,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "iPS細胞など幹細胞技術を使った創薬支援を掲げる（一覧メモ）",
+    "description": "",
     "prefecture": "福岡県",
     "foundedYear": 2006,
     "address": "福岡県大野城市東大利4丁目2番1号",
@@ -108905,7 +108908,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1290801012718"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -108981,7 +108984,7 @@
       "nursing"
     ],
     "categoryLabel": "介護",
-    "description": "介護とクラウドソーシングを組み合わせたサービスや介護入門向けWebメディアを手がける（一覧メモ）",
+    "description": "介護職と要介護者をつなぐクラウドソーシング「JOJOS」や、介護入門向けWebメディア「CARER」を手がけていた。2019年には介護職のスポット求人マッチングを福岡市の実証事業で試した。",
     "prefecture": "東京都",
     "foundedYear": 2015,
     "address": "東京都渋谷区渋谷1丁目12-2",
@@ -108996,9 +108999,12 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011003006426"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011003006426",
+      "https://prtimes.jp/main/html/rd/p/000000001.000025324.html",
+      "https://prtimes.jp/main/html/rd/p/000000002.000025324.html",
+      "https://prtimes.jp/main/html/rd/p/000000003.000025324.html"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "logo": {
       "file": "/logos/4011003006426.png",
       "kind": "header",
@@ -109155,7 +109161,7 @@
       "medical-device"
     ],
     "categoryLabel": "医療機器",
-    "description": "視覚障害者向けの支援装置を開発（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2005,
     "address": "東京都墨田区石原1丁目27番1号",
@@ -109172,7 +109178,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010601039315"
     ],
-    "updatedAt": "2026-10"
+    "updatedAt": "2026-12"
   },
   {
     "id": "6010001172534",
@@ -109486,7 +109492,7 @@
       "medical-materials"
     ],
     "categoryLabel": "医療資材・SPD",
-    "description": "医療機関向けのクラウド型診療材料受発注システムを手がけたとされる（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2013,
     "address": "",
@@ -109503,7 +109509,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010401086198"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2020-10",
       "note": "2020-10-14 清算結了。理由の発表は確認できず"
@@ -109684,7 +109690,7 @@
       "pharma-marketing-support"
     ],
     "categoryLabel": "製薬企業支援",
-    "description": "医療従事者に自由記述アンケートを行う調査会社（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2015,
     "address": "東京都豊島区上池袋1丁目35番12-404号",
@@ -109701,7 +109707,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5013301037928"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -109713,7 +109719,7 @@
       "medical-device"
     ],
     "categoryLabel": "医療機器",
-    "description": "心臓・血管を中心とした再生医療用バイオマテリアルの研究開発（一覧メモ）",
+    "description": "心臓・血管の再生医療の研究開発を手がけていた。2002年に循環器の再生医療システムの研究開発と事業化の計画で、新事業創出促進法に基づく国の認定を受けた。",
     "prefecture": "兵庫県",
     "foundedYear": 2001,
     "address": "兵庫県神戸市中央区港島南町6丁目3番7クリエイティブラボ神戸3階",
@@ -109728,9 +109734,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5140001027874"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5140001027874",
+      "https://www.mhlw.go.jp/houdou/2002/03/h0320-1.html"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -109742,7 +109749,7 @@
       "first-aid"
     ],
     "categoryLabel": "救急",
-    "description": "救急隊がタブレットで患者データを記録し病院へ配信する救命支援システム（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2012,
     "address": "東京都中央区新富1丁目8番2号SHINTOMIBLDG．601",
@@ -109759,7 +109766,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001145911"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -109805,7 +109812,7 @@
       "medical-device"
     ],
     "categoryLabel": "医療機器",
-    "description": "緑内障の目薬をピンポイントで点眼できるデバイスを研究開発（一覧メモ）",
+    "description": "",
     "prefecture": "京都府",
     "foundedYear": 2016,
     "address": "京都府京都市下京区中堂寺南町134番地ASTEM棟7階",
@@ -109822,7 +109829,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6130001056840"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -109834,7 +109841,7 @@
       "health-consulting"
     ],
     "categoryLabel": "健康相談",
-    "description": "がん患者の療養支援事業（一覧メモ）",
+    "description": "",
     "prefecture": "埼玉県",
     "foundedYear": 2000,
     "address": "埼玉県比企郡小川町大字小川516番1ー1205号",
@@ -109851,7 +109858,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2030001072109"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -109899,14 +109906,14 @@
       "nursing"
     ],
     "categoryLabel": "介護",
-    "description": "介護保険の福祉用具貸与事業者向けの事務処理代行（一覧メモ）",
+    "description": "福祉用具サービス事業者に向けて、クラウドなどのICTサービス、事務処理代行、コンサルティングや研修、ヘルプデスク業務を提供する。",
     "prefecture": "大阪府",
     "foundedYear": 2009,
     "address": "大阪府堺市北区長曽根町130番地42",
     "employees": "",
     "founders": [],
     "representatives": [],
-    "exit": "活動停止",
+    "exit": "未上場",
     "parentCompany": "",
     "relatedCompanies": [],
     "corporateNumber": "2120101028158",
@@ -109914,9 +109921,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2120101028158"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2120101028158",
+      "https://www.city.sakai.lg.jp/shisei/toshi/nakamozu-innovation/sousyutu/innovation_case/carebusinesssupportsystem.html"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -109928,7 +109936,7 @@
       "simple-inspection"
     ],
     "categoryLabel": "簡易検査",
-    "description": "遺伝子検査と食事・生活習慣の提案で疾病予防をめざした（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2012,
     "address": "東京都渋谷区道玄坂1丁目19番2号",
@@ -109945,7 +109953,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401099928"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2019-02",
       "note": "2019-02 日本電気サービス株式会社、2021-08 エネクラウド株式会社へ商号変更（法人は存続）。ヘルスケア事業の継続は確認できず"
@@ -110028,7 +110036,7 @@
       "mental-health"
     ],
     "categoryLabel": "メンタルヘルス",
-    "description": "メンタルヘルス関連の情報ポータル・コミュニティサイトの企画（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2014,
     "address": "東京都千代田区平河町2丁目5番3号",
@@ -110045,7 +110053,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010701029716"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -110430,14 +110438,14 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "オキシトシンを使った創薬（一覧メモ）",
+    "description": "北海道大学と金沢大学の研究成果をもとに、自閉スペクトラム症の治療薬として長期持続型オキシトシン類縁体の研究開発を手がける。研究用の動物モデルやオキシトシン測定キットも開発。",
     "prefecture": "静岡県",
     "foundedYear": 2015,
     "address": "静岡県田方郡函南町柏谷1097番地の3",
     "employees": "",
     "founders": [],
     "representatives": [],
-    "exit": "活動停止",
+    "exit": "未上場",
     "parentCompany": "",
     "relatedCompanies": [],
     "corporateNumber": "6430001068673",
@@ -110447,7 +110455,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6430001068673"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -110606,7 +110614,7 @@
       "medical-dx"
     ],
     "categoryLabel": "医療機関DX",
-    "description": "医療機関向けインターネットサービス（一覧メモ）",
+    "description": "医療機関向けの診療予約システムなどのインターネットサービスや、母親向け情報サイト「赤ちゃん、子どもとお出かけ スマイリーマム」の運営を手がけていた。",
     "prefecture": "東京都",
     "foundedYear": 2005,
     "address": "東京都千代田区神田神保町2丁目2番地",
@@ -110621,9 +110629,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010001094738"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010001094738",
+      "https://www.ipros.com/company/detail/2100153/"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -110672,7 +110681,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "ペプチドを使ったがん治療薬の研究開発（一覧メモ）",
+    "description": "京都府立医科大学発のスタートアップで、エリスロポエチン受容体の反応をペプチドで遮断してがん細胞を死滅させる抗がん剤の研究開発を手がけていた。",
     "prefecture": "京都府",
     "foundedYear": 2015,
     "address": "京都府京都市左京区田中門前町103-5",
@@ -110687,9 +110696,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6130001055628"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6130001055628",
+      "https://www.value-press.com/pressrelease/159656"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -110968,7 +110978,7 @@
       "mental-health"
     ],
     "categoryLabel": "メンタルヘルス",
-    "description": "メンタルヘルスの簡易診断・相談サービス（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2015,
     "address": "東京都渋谷区恵比寿西2丁目4番7号",
@@ -110985,7 +110995,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011001107627"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -111060,14 +111070,14 @@
       "simple-inspection"
     ],
     "categoryLabel": "簡易検査",
-    "description": "尿などの検体を使ったバイオマーカー検査（一覧メモ）",
+    "description": "医学・薬学・食品分野向けの研究用試薬を扱う。日本老化制御研究所として、8-OHdGなど酸化ストレスのバイオマーカーを測る研究用の受託分析を手がける。",
     "prefecture": "静岡県",
     "foundedYear": 2003,
     "address": "静岡県袋井市春岡710番地の1",
     "employees": "",
     "founders": [],
     "representatives": [],
-    "exit": "活動停止",
+    "exit": "未上場",
     "parentCompany": "",
     "relatedCompanies": [],
     "corporateNumber": "6080401017547",
@@ -111075,9 +111085,11 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6080401017547"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6080401017547",
+      "https://www.jaica.com/analysis.html",
+      "https://mono.ipros.com/product/detail/2000777504"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -111089,7 +111101,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "再生医療・iPS細胞関連の研究開発（一覧メモ）",
+    "description": "止血・癒着防止用の外科手術装置や人工骨、消炎鎮痛剤など、医薬品・医療機器の研究開発を手がけていた。",
     "prefecture": "東京都",
     "foundedYear": 1989,
     "address": "東京都文京区本郷3丁目38番1号",
@@ -111104,9 +111116,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001094316"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001094316",
+      "https://employment.en-japan.com/comp-25065/"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -111149,7 +111162,7 @@
       "marketing-support"
     ],
     "categoryLabel": "マーケティング支援",
-    "description": "医療情報・ペット情報の提供（一覧メモ）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2006,
     "address": "東京都練馬区練馬4丁目26番11号",
@@ -111166,7 +111179,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1011601012299"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -111210,7 +111223,7 @@
       "medical-management-support"
     ],
     "categoryLabel": "薬局DX・医療経営支援",
-    "description": "調剤薬局に特化した経営コンサルティング（一覧メモ）",
+    "description": "",
     "prefecture": "茨城県",
     "foundedYear": 2012,
     "address": "茨城県つくば市吾妻1丁目16番地2デュオヒルズつくば吾妻105号",
@@ -111227,7 +111240,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7050001034829"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -111301,7 +111314,7 @@
       "nursing"
     ],
     "categoryLabel": "介護",
-    "description": "医療・介護・保育向けのPepperロボットアプリ開発（一覧メモ）",
+    "description": "システムコンサルティング、システム開発、デジタルコンテンツ制作を手がける。2015〜16年ごろはPepper向けに、介護施設の高齢者が楽しむレクリエーション・脳トレアプリを開発していた。",
     "prefecture": "東京都",
     "foundedYear": 2013,
     "address": "東京都中央区銀座1丁目20番1号",
@@ -111317,9 +111330,12 @@
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001154716",
-      "https://fubright.co.jp/"
+      "https://fubright.co.jp/",
+      "https://news.mynavi.jp/techplus/article/20160803-Pepper_biz/",
+      "https://newswitch.jp/p/2804",
+      "https://www.amed.go.jp/koubo/02/01/0201C_00137.html"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "logo": {
       "file": "/logos/4010001154716.png",
       "kind": "header",
@@ -111371,7 +111387,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "再生医療の研究、機能性食品素材（一覧メモ）",
+    "description": "",
     "prefecture": "徳島県",
     "foundedYear": 2003,
     "address": "徳島県徳島市雑賀町西開11番地2",
@@ -111388,7 +111404,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8480001003533"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -111439,14 +111455,14 @@
       "simple-inspection"
     ],
     "categoryLabel": "簡易検査",
-    "description": "病気の予測・診断・治療に役立つバイオマーカーの研究（一覧メモ）",
+    "description": "抗体医薬の製造に使う抗体結合タンパク質の開発・製造・販売と、研究支援製品の製造・販売を行う、香川県東かがわ市の会社。",
     "prefecture": "香川県",
     "foundedYear": 2005,
     "address": "香川県東かがわ市西村1488番地1",
     "employees": "",
     "founders": [],
     "representatives": [],
-    "exit": "活動停止",
+    "exit": "未上場",
     "parentCompany": "",
     "relatedCompanies": [],
     "corporateNumber": "3480001005773",
@@ -111454,9 +111470,10 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3480001005773"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3480001005773",
+      "https://www.kagawa-isf.jp/wp-content/uploads/2023/08/purotenoba.pdf"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -112032,7 +112049,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "再生医療・iPS細胞関連の事業（一覧メモ）",
+    "description": "大学・研究機関の技術を導入して再生医療製品の研究開発を進めたベンチャー。角膜上皮の細胞シートや、iPS細胞由来肝細胞による肝疾患治療などの開発に取り組んでいた。",
     "prefecture": "東京都",
     "foundedYear": 2000,
     "address": "東京都港区虎ノ門1丁目1番12号",
@@ -112047,9 +112064,11 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010401053937"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010401053937",
+      "https://kyodonewsprwire.jp/release/201409023340",
+      "https://www.yakuji.co.jp/entry48155.html"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "previousExit": "未上場",
     "statusNote": "法人は存続しているが、公式サイト・発表から事業の実態を確認できない"
   },
@@ -112169,7 +112188,7 @@
       "recruting-solutions"
     ],
     "categoryLabel": "介護・人材",
-    "description": "尼崎市の介護関連会社。介護人材の育成・研修や薬局経営を手がける（2016年頃の一覧による）",
+    "description": "兵庫県尼崎市の会社。2013年に介護保険の福祉用具貸与・販売事業所「ヨウグキング」を開設し、尼崎市・川西市・猪名川町で福祉用具の貸与・販売を手がけていた。",
     "prefecture": "兵庫県",
     "foundedYear": 2012,
     "address": "兵庫県尼崎市昭和南通3丁目26番第一松本ビル2階",
@@ -112187,9 +112206,10 @@
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7140001088832",
-      "http://www.act1.jp/"
+      "http://www.act1.jp/",
+      "https://kaigo.homes.co.jp/scare/ob_2873009001/"
     ],
-    "updatedAt": "2026-10"
+    "updatedAt": "2026-12"
   },
   {
     "id": "6122001028374",
@@ -113452,7 +113472,7 @@
       "nursing"
     ],
     "categoryLabel": "介護",
-    "description": "介護施設・高齢者専用住宅の運営を手がけた会社（2016年頃の一覧による）",
+    "description": "",
     "prefecture": "神奈川県",
     "foundedYear": 2006,
     "address": "",
@@ -113469,7 +113489,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3020001058990"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2017-12",
       "note": "2017年12月7日に清算結了。事業の譲渡先や解散理由は公表を確認できなかった"
@@ -113551,7 +113571,7 @@
       "dental"
     ],
     "categoryLabel": "歯科領域",
-    "description": "歯科医院での口腔がん検診の仕組みづくりを目指した会社（2016年頃の一覧による）。のち商号変更",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2015,
     "address": "東京都港区南青山2丁目2番15号",
@@ -113568,7 +113588,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011101075452"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2018-03",
       "note": "2018年3月にヘルシーエージェントへ、2026年2月にミートタカモリへ商号変更。口腔がん検診事業の継続・終了の公表は確認できず、法人は存続"
@@ -113582,7 +113602,7 @@
       "pharma"
     ],
     "categoryLabel": "製薬・創薬",
-    "description": "iPS細胞を使った再生医療（2016年頃の一覧による）に取り組んだ京都のベンチャー",
+    "description": "",
     "prefecture": "京都府",
     "foundedYear": 2015,
     "address": "",
@@ -113599,7 +113619,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9130001055170"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2022-04",
       "note": "2022年4月5日に清算結了。事業内容や解散理由は公表を確認できなかった"
@@ -113861,7 +113881,7 @@
       "personal-health-record"
     ],
     "categoryLabel": "PHR",
-    "description": "健康管理・健康計測の機器・サービスを手がけた会社（2016年頃の一覧による）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2008,
     "address": "",
@@ -113878,7 +113898,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001115364"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2016-06",
       "note": "2016年6月27日に清算結了。解散の理由は公表を確認できなかった"
@@ -113955,7 +113975,7 @@
       "medical-image"
     ],
     "categoryLabel": "医療画像",
-    "description": "小型の光子（X線・赤外線）発生装置による非破壊検査・医療イメージングを手がけた（2016年頃の一覧による）",
+    "description": "卓上型放射光装置「MIRRORCLE」や電子加速器を開発・製造し、高エネルギーX線による非破壊検査や材料分析の用途に提供していた滋賀県の会社。2020年12月に清算結了。",
     "prefecture": "滋賀県",
     "foundedYear": 1997,
     "address": "",
@@ -113970,9 +113990,11 @@
     "region": "JP",
     "source": "Healthtech DB 編集部調べ（2026-10）",
     "sources": [
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2160001010757"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2160001010757",
+      "https://www.photon-production.co.jp/",
+      "https://www.photon-production.co.jp/j/company/history.htm"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2020-12",
       "note": "2020年12月10日に清算結了。解散の理由は公表を確認できなかった"
@@ -114645,7 +114667,7 @@
       "pharma"
     ],
     "categoryLabel": "CRO・製薬・創薬",
-    "description": "ゲノム・臨床研究の支援会社。九州大学やキューサイと食品の健康効果の臨床研究を行った（一覧では創薬）",
+    "description": "ゲノムコホート研究を基盤に、医薬品・機能性食品の臨床研究・臨床試験の受託と創薬研究開発を行う会社。2014年には九州大学・キューサイとケール青汁の臨床試験結果を発表した。",
     "prefecture": "東京都",
     "foundedYear": 2000,
     "address": "東京都台東区上野3丁目2番2号",
@@ -114666,7 +114688,7 @@
       "https://prtimes.jp/main/html/rd/p/000000018.000003705.html",
       "https://hubitgenomix.com/"
     ],
-    "updatedAt": "2026-10"
+    "updatedAt": "2026-12"
   },
   {
     "id": "9500001003380",
@@ -114952,7 +114974,7 @@
       "doctor-network"
     ],
     "categoryLabel": "医師ネットワーク",
-    "description": "医療従事者向けSNSや病院検索サービスを手がけた会社（2016年頃の一覧による）。ソリトンシステムズに合併",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2011,
     "address": "",
@@ -114969,7 +114991,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010401094553"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2015-11",
       "note": "2015年11月17日にITセキュリティ企業のソリトンシステムズへ吸収合併され解散。医療SNS事業の扱いは公表を確認できなかった"
@@ -114983,7 +115005,7 @@
       "health-consulting"
     ],
     "categoryLabel": "健康相談",
-    "description": "ユーザーのつぶやきから健康アドバイスを返すサービス「アップヘルス」を運営した（2016年頃の一覧による）",
+    "description": "",
     "prefecture": "兵庫県",
     "foundedYear": 2012,
     "address": "",
@@ -115000,7 +115022,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011101062850"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2018-06",
       "note": "2018年6月11日に清算結了。サービス終了の告知や解散理由は確認できなかった"
@@ -115148,7 +115170,7 @@
       "marketing-support"
     ],
     "categoryLabel": "マーケティング支援",
-    "description": "メディカル・ヘルスケア分野のWebサイトを運営した会社（2016年頃の一覧による）",
+    "description": "",
     "prefecture": "東京都",
     "foundedYear": 2012,
     "address": "",
@@ -115165,7 +115187,7 @@
     "sources": [
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011001090571"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "ended": {
       "date": "2019-04",
       "note": "2019年4月25日に清算結了。解散の理由は公表を確認できなかった"
