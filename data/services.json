@@ -1837,11 +1837,11 @@
     "company": "株式会社エス・エム・エス",
     "companyId": "2010001134117",
     "category": "health-insuarance-market",
-    "description": "健康保険組合、協会けんぽ、自治体向けに、ICTを使った遠隔での特定保健指導などを受託提供した事業。2026年3月期の売上高は5億9000万円。",
+    "description": "健康保険組合、協会けんぽ、自治体向けに、ICTを使った遠隔での特定保健指導などを受託提供した事業。2026年3月期の売上高は5億9000万円。2026年12月1日に会社分割でメドケアへ承継された。",
     "hp": "",
     "startedYear": 2017,
-    "status": "提供中",
-    "successor": "メドケア株式会社（エムスリー子会社、企業DB id: 5011101073020）",
+    "status": "譲渡",
+    "successor": "メドケア株式会社（エムスリーのグループ会社）",
     "milestones": [
       {
         "date": "2026-03",
@@ -1854,19 +1854,26 @@
       {
         "date": "2026-12",
         "text": "2026年12月1日に承継の効力発生（予定）"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "簡易吸収分割により、データヘルス事業（特定保健指導等）をメドケア株式会社へ承継",
+        "source": "https://www.bm-sms.co.jp/service/healthcare/"
       }
     ],
     "endReasons": [
       "restructuring"
     ],
-    "endReasonNote": "エス・エム・エスは「事業ポートフォリオの見直し」の一環で、注力領域へ経営資源を集中するためと説明している。",
+    "endReasonNote": "エス・エム・エスは、事業ポートフォリオの見直しの一環で、注力領域に経営資源を集中させるためと説明した。",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000122.000013298.html",
       "https://prtimes.jp/main/html/rd/p/000000224.000013298.html",
       "https://maonline.jp/news/20261021b",
-      "https://zaikei.co.jp/article/20261022/874440.html"
+      "https://zaikei.co.jp/article/20261022/874440.html",
+      "https://www.bm-sms.co.jp/service/healthcare/",
+      "https://www.bm-sms.co.jp/ir-news/20261021-2/"
     ],
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "type": "specific-health-guidance",
     "startedAt": "2017-09",
     "lessons": "人材・介護が主力の会社では、遠隔特定保健指導などのデータヘルス事業は注力領域から外れやすく、医療・健康の事業基盤を持つ会社へ移されることがある。",
@@ -1874,7 +1881,23 @@
       "kind": "譲渡",
       "date": "2026-12-01",
       "announcedAt": "2026-10",
-      "note": "簡易吸収分割でメドケアへ承継（効力発生 2026年12月1日予定）"
+      "note": "簡易吸収分割でメドケアへ承継（効力発生 2026年12月1日予定）",
+      "confirmedAt": "2026-12-02",
+      "confirmNote": "エス・エム・エスのサービス紹介ページが「2026年12月1日よりメドケア株式会社に承継」と、予定ではなく実施として書いていることを確かめた（完了の適時開示は簡易分割のため出ていない）"
+    },
+    "endedAt": "2026-12-01",
+    "after": {
+      "event": "会社分割（簡易吸収分割）でメドケアへ承継",
+      "fate": "同一サービス継続（運営会社が変更）",
+      "asOf": "2026-12"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "事業ポートフォリオの見直しの一環で、注力領域に経営資源を集中させるため"
     }
   },
   {
@@ -1883,11 +1906,11 @@
     "company": "株式会社エス・エム・エス",
     "companyId": "2010001134117",
     "category": "health-corporate-management",
-    "description": "医療機関や介護事業所向けに、ストレスチェックの実施、オンライン受検、結果の集計・分析を代行したサービス。2026年3月期の売上高は1億7900万円。",
+    "description": "医療機関や介護事業所向けに、ストレスチェックの実施、オンライン受検、結果の集計・分析を代行したサービス。2026年3月期の売上高は1億7900万円。2026年12月1日にウェルネス・コミュニケーションズへ譲渡された。",
     "hp": "",
     "startedYear": 2016,
-    "status": "提供中",
-    "successor": "ウェルネス・コミュニケーションズ株式会社",
+    "status": "譲渡",
+    "successor": "ウェルネス・コミュニケーションズ株式会社（新設の株式会社ストレスチェックを子会社化）",
     "milestones": [
       {
         "date": "2026-10",
@@ -1896,17 +1919,23 @@
       {
         "date": "2026-12",
         "text": "2026年12月1日に効力発生（予定）"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "ウェルネス・コミュニケーションズが、新設分割で設立された株式会社ストレスチェックの全株式を取得し子会社化（吸収合併は2027年1月5日の予定）",
+        "source": "https://contents.xj-storage.jp/xcontents/AS05024/42d4ce9c/2e2f/429d/9366/e7743698d700/140120261201589957.pdf"
       }
     ],
     "endReasons": [
       "restructuring"
     ],
-    "endReasonNote": "エス・エム・エスは「事業ポートフォリオの見直し」を行い、注力領域へ経営資源を集中させるためと説明している。",
+    "endReasonNote": "エス・エム・エスは、事業ポートフォリオの見直しの一環で、注力領域に経営資源を集中させるためと説明した。",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000032.000013298.html",
-      "https://zaikei.co.jp/article/20261022/874440.html"
+      "https://zaikei.co.jp/article/20261022/874440.html",
+      "https://contents.xj-storage.jp/xcontents/AS05024/42d4ce9c/2e2f/429d/9366/e7743698d700/140120261201589957.pdf"
     ],
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "type": "stress-check-survey",
     "startedAt": "2016-03",
     "lessons": "医療・介護事業所向けのストレスチェック代行は、事業ポートフォリオの見直しで非注力と判断され、健康管理サービスを本業とする会社へ移された。周辺サービスは専業に集まりやすい。",
@@ -1914,7 +1943,24 @@
       "kind": "譲渡",
       "date": "2026-12-01",
       "announcedAt": "2026-10",
-      "note": "新設分割で設立する会社の全株式をウェルネス・コミュニケーションズに譲渡（効力発生 2026年12月1日予定）"
+      "note": "新設分割で設立する会社の全株式をウェルネス・コミュニケーションズに譲渡（効力発生 2026年12月1日予定）",
+      "confirmedAt": "2026-12-02",
+      "confirmNote": "譲受側ウェルネス・コミュニケーションズの2026-12-01の適時開示で、株式取得の実行を確かめた"
+    },
+    "endedAt": "2026-12-01",
+    "after": {
+      "event": "新設分割で設立した会社の全株式を譲渡",
+      "fate": "同一サービス継続（運営会社が変更）",
+      "asOf": "2026-12",
+      "note": "ウェルネス・コミュニケーションズは株式会社ストレスチェックを2027年1月5日に吸収合併する予定"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "事業ポートフォリオの見直しの一環で、注力領域に経営資源を集中させるため"
     }
   },
   {
@@ -8137,7 +8183,7 @@
     "description": "診療所向けのクラウド型電子カルテで、日医標準レセプトソフト（ORCA）と連携する。2016年に「きりんZERO」の名前で無料提供を始め、2021年にPHC（のちにウィーメックス）へ事業が譲渡された。",
     "hp": "",
     "startedYear": 2016,
-    "status": "不明",
+    "status": "譲渡",
     "startedAt": "2016-12",
     "endedAt": "2021-04",
     "successor": "PHC株式会社（2023年4月からPHCグループのウィーメックス株式会社が運営）",
@@ -8189,7 +8235,7 @@
       "https://prtimes.jp/main/html/rd/p/000000004.000107062.html",
       "https://www.marr.jp/genre/topics/news/entry/27407"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "type": "clinic-cloud-emr",
     "lessons": "無料のクラウド電子カルテは導入数を武器に、オンプレ中心の大手医療ITがクラウド型を品ぞろえに加えるための買収対象になった。無料で数を取る型は、大手への売却という出口を持ちやすい。",
     "endReasonInfo": {
@@ -8201,8 +8247,9 @@
     },
     "after": {
       "event": "譲渡",
-      "fate": "同一サービス継続（運営会社が変更）",
-      "asOf": "2026-10"
+      "fate": "未確認",
+      "asOf": "2026-12",
+      "note": "運営は2023年4月からウィーメックス。いまの提供状況は確かめられていない（App Store のアプリの最終更新は2023年5月）"
     },
     "pastEvents": [
       {
@@ -8226,7 +8273,7 @@
     "description": "レセプトデータを軸に、会計ソフトやSPDなど院内のデータを統合して病院の経営状況を可視化する医療経営サポートシステム。保険診療を行う医療機関に月額で提供。",
     "hp": "",
     "startedYear": null,
-    "status": "不明",
+    "status": "提供中",
     "milestones": [
       {
         "date": "2021-04",
@@ -8241,17 +8288,13 @@
         "text": "本店移転を登記。製品サイトは公開されているが、会社サイトは2026年10月時点で503エラー"
       }
     ],
-    "endReasons": [
-      "unknown"
-    ],
-    "endReasonNote": "製品サイトは公開されており、終了の告知はない。会社サイトの停止や厚生年金適用事業所の登録がないことから活動状況は確認できない。",
     "sources": [
       "https://apollo-hcx.jp/",
       "https://initial.inc/companies/A-26521",
       "https://www.firstcvc.jp/company/apollo-tech.jp",
       "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9290001064750"
     ],
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "type": "hospital-management-bi"
   },
   {
@@ -9858,15 +9901,20 @@
     "company": "NOVENINE",
     "companyId": "6120001210860",
     "category": "dental",
-    "description": "歯科医療の現場から生まれたとうたう、口臭を測定できる電動歯ブラシ。クラウドファンディングで先行販売した消費者向けハードウェア。",
+    "description": "歯科医療の現場から生まれたとうたう、口臭を測定できる電動歯ブラシ。クラウドファンディングで先行販売した消費者向けハードウェアで、2022年7月31日に事業を止めた。",
     "hp": "",
     "startedYear": 2021,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2021-03",
     "milestones": [
       {
         "date": "2021-03",
         "text": "Makuakeで先行販売（目標金額50万円）"
+      },
+      {
+        "date": "2022-07-01",
+        "text": "2022年7月31日をもって事業を停止し、アプリ・EC・修理・サポートを止めると告知",
+        "source": "https://www.makuake.com/project/novenine_smash/communication/"
       },
       {
         "date": "2022-08",
@@ -9878,15 +9926,31 @@
       }
     ],
     "endReasons": [
-      "unknown"
+      "business-viability"
     ],
-    "endReasonNote": "一般販売や事業終了の告知は見つからず、理由は公表されていない。",
+    "endReasonNote": "運営会社は、経営環境の中で経営の維持が難しくなり、事業を止めざるを得なくなったと告知した。",
     "sources": [
       "https://www.makuake.com/project/novenine_smash/",
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6120001210860"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6120001210860",
+      "https://www.makuake.com/project/novenine_smash/communication/"
     ],
-    "updatedAt": "2026-11",
-    "type": "dental-oralcare-device"
+    "updatedAt": "2026-12",
+    "type": "dental-oralcare-device",
+    "endedAt": "2022-07-31",
+    "after": {
+      "event": "事業を停止",
+      "fate": "提供終了",
+      "asOf": "2026-12",
+      "note": "アプリへのログイン、ECでの購入、修理、サポートをすべて止めた"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "経営の維持が困難な事態となり、事業の停止をせざるを得ない状況となった"
+    }
   },
   {
     "id": "b-1f3c5983",
@@ -15439,12 +15503,12 @@
     "name": "介護・看護スポットワーク「Ucare（ユーケア）」",
     "company": "株式会社USEN WORKING（USEN-NEXT GROUP）",
     "category": "recruting-solutions",
-    "description": "介護施設・医療機関と介護職・看護師を、面接なしで数時間〜1日単位でマッチングするアプリ。施設側の手数料で収益を得る。飲食向けの単発バイト事業のノウハウを介護に転用した。",
+    "description": "介護施設・医療機関と介護職・看護師を、面接なしで数時間〜1日単位でマッチングするアプリ。施設側の手数料で収益を得る。飲食向けの単発バイト事業のノウハウを介護に転用した。2026年12月1日に事業がメドレーへ承継された。",
     "hp": "",
     "startedYear": 2021,
-    "status": "提供中",
+    "status": "譲渡",
     "startedAt": "2021-04",
-    "successor": "株式会社メドレー（吸収分割で承継、2026年12月1日効力発生予定）",
+    "successor": "株式会社メドレー",
     "milestones": [
       {
         "date": "2021-04",
@@ -15465,21 +15529,29 @@
       {
         "date": "2026-09",
         "text": "メドレーが吸収分割で事業を承継すると決定（取得価額3億3,000万円と報道）。効力発生は2026年12月1日予定"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "吸収分割でメドレーに承継。サービスはメドレーのもとで続く",
+        "source": "https://ucare.works/terms"
       }
     ],
     "endReasons": [
       "acquisition"
     ],
-    "endReasonNote": "メドレーは、自社の人材プラットフォーム事業の顧客基盤にスポットワークのマッチング機会を提供し、単発から長期雇用まで対応するためと説明。USEN WORKING側が手放す理由は、確認した報道・資料では公表されていない。",
+    "endReasonNote": "USEN WORKING は、医療・介護・福祉の領域に知見を持つメドレーとのシナジーで、Ucare の提供価値を高められると判断したと説明した。",
     "lessons": "介護・看護のスポットワークは、飲食向け単発バイトのノウハウで始まったが、医療・介護の求人顧客を多く持つ会社に譲られる。単発から長期雇用までつなげられる顧客基盤を持つ側が、担い手として強い。",
     "sources": [
       "https://unext-hd.co.jp/newsrelease/images/20210412_usenworking_ucare.pdf",
       "https://unext-hd.co.jp/newsrelease/images/20210909_usenworking_ucare_kaigo.pdf",
       "https://unext-hd.co.jp/newsrelease/images/20230323_usenworking_ucare_nurse%20.pdf",
       "https://www.nihon-ma.co.jp/news/20260917_4480-43/",
-      "https://maonline.jp/news/20260917d"
+      "https://maonline.jp/news/20260917d",
+      "https://ucare.works/terms",
+      "https://usen-working.co.jp/news/20260918.html",
+      "https://lp.ucare.works/"
     ],
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "themes": [
       "medical-jobs"
     ],
@@ -15488,7 +15560,23 @@
       "kind": "譲渡",
       "date": "2026-12-01",
       "announcedAt": "2026-09",
-      "note": "メドレーが吸収分割で承継（効力発生 2026年12月1日予定）"
+      "note": "メドレーが吸収分割で承継（効力発生 2026年12月1日予定）",
+      "confirmedAt": "2026-12-02",
+      "confirmNote": "2026-12-02 に Ucare の利用規約の運営者が株式会社メドレーになり、サービスサイトの表記も MEDLEY, INC. に変わったことを確かめた（完了のお知らせは見つからない）"
+    },
+    "endedAt": "2026-12-01",
+    "after": {
+      "event": "吸収分割でメドレーへ承継",
+      "fate": "同一サービス継続（運営会社が変更）",
+      "asOf": "2026-12"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "メドレーとのシナジーで事業の提供価値を高められると判断"
     }
   },
   {
@@ -17811,10 +17899,10 @@
     "company": "株式会社オプティム",
     "companyId": "4300001001392",
     "category": "health-consulting",
-    "description": "遠隔診療アプリ「ポケットドクター」上で、相談者が時間を予約し、全国の専門医にビデオで健康相談できる機能。開始時は約60科目・150名の専門医が参加し、10分2,000円（税別）から。",
+    "description": "遠隔診療アプリ「ポケットドクター」上で、相談者が時間を予約し、全国の専門医にビデオで健康相談できた機能。開始時は約60科目・150名の専門医が参加し、10分2,000円（税別）から。2023年2月28日に終了した。",
     "hp": "",
     "startedYear": 2016,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2016-07",
     "milestones": [
       {
@@ -17830,6 +17918,11 @@
         "text": "名称を「オンライン診療ポケットドクター」に変更"
       },
       {
+        "date": "2023-02-28",
+        "text": "「健康相談ポケットドクター」を終了。健康相談は MRT の「Door. into 健康相談」で使えると案内（告知は2023-02-13）",
+        "source": "https://www.pocketdoctor.jp/consultation/"
+      },
+      {
         "date": "2026-10",
         "text": "公式サイトは導入医療機関でのオンライン診療のみを案内しており、予約相談の記載はない"
       }
@@ -17837,18 +17930,33 @@
     "endReasons": [
       "unknown"
     ],
-    "endReasonNote": "予約相談の終了告知は見つからず、終了時期・理由は不明。現在の公式サイトにはオンライン診療の機能のみが記載されている。",
     "sources": [
       "https://www.optim.co.jp/corporate/history",
       "https://www.pocketdoctor.jp/",
       "https://www.optim.co.jp/wp-content/uploads/2016/06/20160705_pocketdoctor.pdf",
-      "https://www.optim.co.jp/wp-content/uploads/2016/04/20160419_pocketdoctor.pdf"
+      "https://www.optim.co.jp/wp-content/uploads/2016/04/20160419_pocketdoctor.pdf",
+      "https://www.pocketdoctor.jp/consultation/"
     ],
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "themes": [
       "doctor-qa"
     ],
-    "type": "doctor-chat-consultation"
+    "type": "doctor-chat-consultation",
+    "endedAt": "2023-02-28",
+    "successor": "MRT株式会社「Door. into 健康相談」（利用先として案内）",
+    "after": {
+      "event": "提供を終了",
+      "fate": "別サービスへ移行",
+      "asOf": "2026-12",
+      "note": "健康相談は MRT の「Door. into 健康相談」で引き続き使えると案内した。オンライン診療のポケットドクターは提供を続ける"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "理由を確認できていない",
+      "interpretation": "なし"
+    }
   },
   {
     "id": "b-eb8bf216",
@@ -89629,10 +89737,10 @@
     "company": "株式会社Eat Smart",
     "companyId": "6011001054276",
     "category": "personal-health-record",
-    "description": "管理栄養士が日本食品標準成分表に基づき計算した一般料理・市販食品・外食の15万件超のカロリー・栄養価データを、CSVやAPIで企業にライセンス提供（累計100社以上）",
+    "description": "管理栄養士が日本食品標準成分表に基づき計算した、一般料理・市販食品・外食の15万件超のカロリー・栄養価データを、CSVやAPIで企業にライセンス提供した（累計100社以上）。運営会社は2023年5月にSARAHと合併した。",
     "hp": "",
     "startedYear": null,
-    "status": "不明",
+    "status": "統合",
     "milestones": [
       {
         "date": "2021-07",
@@ -89643,26 +89751,47 @@
         "date": "2022-05-09",
         "text": "株式会社SARAHがEat Smartを買収。Eat Smartのデータを外食トレンド分析の「FoodDataBank」で扱うと発表",
         "source": "https://prtimes.jp/main/html/rd/p/000000098.000012648.html"
+      },
+      {
+        "date": "2023-05-01",
+        "text": "株式会社Eat Smart が株式会社SARAH と合併",
+        "source": "https://www.eatsmart.co.jp/"
       }
     ],
     "endReasons": [
-      "unknown"
+      "acquisition"
     ],
-    "endReasonNote": "Eat Smartの合併（2023年5月）後の提供状況は確認できなかった",
+    "endReasonNote": "2022年に SARAH が Eat Smart を買収し、2023年5月に合併した。データの扱いは FoodDataBank に移すと発表したが、ESカロリーデータの提供がどうなったかは書かれていない。",
     "sources": [
       "https://www.istyle.co.jp/news/press/2021/07/0715.html",
       "https://prtimes.jp/main/html/rd/p/000000098.000012648.html",
-      "https://www.eatsmart.co.jp/"
+      "https://www.eatsmart.co.jp/",
+      "https://fooddatabank.net/caloriedata"
     ],
     "type": "phr-data-platform",
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "pastEvents": [
       {
         "date": "2023-05",
         "text": "株式会社Eat Smartが株式会社SARAHに合併し解散",
         "source": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011001054276"
       }
-    ]
+    ],
+    "endedAt": "2023-05-01",
+    "successor": "株式会社SARAH（合併）",
+    "after": {
+      "event": "運営会社が株式会社SARAHと合併",
+      "fate": "未確認",
+      "asOf": "2026-12",
+      "note": "SARAH の「FoodDataBank」は料理・市販食品・外食の栄養データ（CalorieData）を提供しているが、ESカロリーデータの名前や引き継ぎは書かれていない"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "理由を確認できていない",
+      "interpretation": "なし"
+    }
   },
   {
     "id": "b-08a50fc5",
@@ -91322,10 +91451,10 @@
     "company": "株式会社コア・クリエイトシステム",
     "companyId": "8350001000568",
     "category": "electronic-health-record",
-    "description": "Android端末から使える電子カルテシステム。2011年に宮崎大学医学部附属病院がAndroid端末による電子カルテ環境を構築した",
+    "description": "病院向けの電子カルテシステムで、Android端末からも使えた。2011年に宮崎大学医学部附属病院がAndroid端末による電子カルテ環境を構築した。2024年3月末で保守サポートを終え、後継製品「カルテ Man・Go!」に引き継いだ。",
     "hp": "",
     "startedYear": 2011,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2011-03",
     "startBasis": "発表（メディカルwatch 2011-03-10）",
     "milestones": [
@@ -91333,17 +91462,44 @@
         "date": "2011-03",
         "text": "Android対応の電子カルテ「WATATUMI」を発表。宮崎大学医学部附属病院がAndroid端末による電子カルテ環境を構築（報道）",
         "source": "https://www.e-radfan.com/product/84/"
+      },
+      {
+        "date": "2021-08",
+        "text": "WATATUMI の保守サポートを2024年3月31日で終えると告知（後継製品は「カルテ Man・Go!」）",
+        "source": "https://www.corecreate.com/news/img/NEWSRELEASE_20210820.pdf"
+      },
+      {
+        "date": "2024-03-31",
+        "text": "保守サポートを終了",
+        "source": "https://www.corecreate.com/news/img/NEWSRELEASE_20210820.pdf"
       }
     ],
     "endReasons": [
-      "unknown"
+      "development-production"
     ],
-    "endReasonNote": "2011年以降の提供状況は一次情報で確認できなかった（終了の告知も見つからない）",
+    "endReasonNote": "OS やハードウェアなど環境の移り変わりで開発環境を保つのが難しくなり、サポートを続けられないと判断したと告知した。後継製品は「カルテ Man・Go!」。",
     "sources": [
-      "https://www.e-radfan.com/product/84/"
+      "https://www.e-radfan.com/product/84/",
+      "https://www.corecreate.com/news/img/NEWSRELEASE_20210820.pdf",
+      "https://www.corecreate.com/02_00_product.html"
     ],
     "type": "hospital-emr",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "endedAt": "2024-03-31",
+    "successor": "同社の後継製品「カルテ Man・Go!」",
+    "after": {
+      "event": "保守サポートを終了",
+      "fate": "別サービスへ移行",
+      "asOf": "2026-12"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "OS及びハードウェア等の環境の変遷に伴い開発環境の維持が難しく、サポート継続が困難"
+    }
   },
   {
     "id": "b-fa815595",
@@ -92163,10 +92319,10 @@
     "company": "ボクシーズ株式会社",
     "companyId": "7010001116102",
     "category": "nursing",
-    "description": "LEDとSIMを一体化した電球の点灯・消灯から、離れて暮らす高齢者の安否を家族に知らせる見守りサービス。ボクシーズが開発し、2019年からは同じ代表のハローライト株式会社（現 ハローテクノロジーズ）が開発・販売・運営。ヤマト運輸の見守りサービスとも連携",
+    "description": "LEDとSIMを一体化した電球の点灯・消灯から、離れて暮らす高齢者の安否を家族に知らせる見守りサービス。ボクシーズが開発し、2019年からはグループ会社のハローライト株式会社（現 ハローテクノロジーズ）が開発・販売・運営する。ヤマト運輸の見守りサービスとも連携。",
     "hp": "",
     "startedYear": 2018,
-    "status": "譲渡",
+    "status": "提供中",
     "milestones": [
       {
         "date": "2016-08",
@@ -92185,32 +92341,23 @@
       {
         "date": "2023-12",
         "text": "ヤマト運輸「クロネコ見守りサービス ハローライト訪問プラン」と連携（報道）"
+      },
+      {
+        "date": "2026-11-18",
+        "text": "東京都江東区が「Hello Light」の見守りサービスの導入を発表",
+        "source": "https://hellolight.jp/"
       }
     ],
-    "endReasons": [
-      "unknown"
-    ],
-    "endReasonNote": "ボクシーズからグループ会社のハローライト株式会社へ事業が移った（2019年の発表で同社が開発・販売・運営）。移管の理由は説明されていない",
     "sources": [
       "https://www.value-press.com/pressrelease/213475",
-      "https://www.value-press.com/pressrelease/225414"
+      "https://www.value-press.com/pressrelease/225414",
+      "https://hellolight.jp/",
+      "https://boxyz.com/"
     ],
     "type": "elderly-home-monitoring",
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "startedAt": "2018-12-26",
-    "startBasis": "ボクシーズが点灯がわかる電球『ハローライト』の販売開始を発表（クラウドファンディングでの先行販売）",
-    "endReasonInfo": {
-      "sources": [
-        "会社発表"
-      ],
-      "stated": "理由を確認できていない",
-      "interpretation": "なし"
-    },
-    "after": {
-      "event": "譲渡",
-      "fate": "未確認",
-      "asOf": "2026-10"
-    }
+    "startBasis": "ボクシーズが点灯がわかる電球『ハローライト』の販売開始を発表（クラウドファンディングでの先行販売）"
   },
   {
     "id": "b-3d6ac8eb",
@@ -92809,11 +92956,11 @@
     "company": "ケンコーコム株式会社（のちRakuten Direct株式会社）",
     "companyId": "5010401027198",
     "category": "pharmacy-dx",
-    "description": "健康関連商品のECサイトで、解熱鎮痛薬などの第1類・第2類一般用医薬品を、店舗に行けない人も含む消費者にインターネット通販で販売していた事業。",
+    "description": "健康関連商品のECサイトで、解熱鎮痛薬などの第1類・第2類一般用医薬品を、店舗に行けない人も含む消費者にインターネット通販で販売していた事業。2022年に店舗名が「楽天24 ヘルスケア館」に変わり、楽天グループのもとで続いている。",
     "hp": "",
     "startedYear": null,
-    "status": "不明",
-    "endedAt": "2009-06",
+    "status": "統合",
+    "endedAt": "2022-02-21",
     "milestones": [
       {
         "date": "2009-06",
@@ -92829,18 +92976,30 @@
         "date": "2013-01",
         "text": "最高裁判決で勝訴が確定し、第1類・第2類医薬品のネット販売を再開",
         "source": "https://www.itmedia.co.jp/news/articles/1301/11/news113.html"
+      },
+      {
+        "date": "2019",
+        "text": "運営会社の Rakuten Direct（旧ケンコーコム）が楽天に吸収合併される",
+        "source": "https://netshop.impress.co.jp/node/9534"
+      },
+      {
+        "date": "2022-02-21",
+        "text": "「ケンコーコム 楽天市場店」を「楽天24 ヘルスケア館」に改称",
+        "source": "https://netshop.impress.co.jp/node/9534"
       }
     ],
     "endReasons": [
-      "regulation"
+      "acquisition"
     ],
-    "endReasonNote": "改正薬事法の施行に伴う厚生労働省令で第1類・第2類医薬品の郵便等販売が原則禁止され、2009年6月から販売できなくなった。行政訴訟で勝訴が確定した2013年1月に再開。",
+    "endReasonNote": "運営会社の Rakuten Direct（旧ケンコーコム）は2019年に楽天に吸収合併され、2022年2月に店舗名が「楽天24 ヘルスケア館」に変わった。医薬品のネット販売は楽天グループのもとで続いている。2009年6月〜2013年1月には、改正薬事法の省令で第1類・第2類の郵便等販売が原則禁止され、販売を休止していた。",
     "sources": [
       "https://www.itmedia.co.jp/news/articles/1301/11/news113.html",
-      "https://japan.cnet.com/article/35017258/"
+      "https://japan.cnet.com/article/35017258/",
+      "https://netshop.impress.co.jp/node/9534",
+      "https://www.rakuten.co.jp/kenkocom/info.html"
     ],
     "type": "online-pharmacy",
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "lessons": "一般用医薬品のネット販売は、改正薬事法の省令で第1類・第2類の郵便等販売が原則禁止され止まったが、行政訴訟で勝訴して再開できた。規制で事業が止まっても、法的に争う道が残されている。",
     "knownSince": "2009-06",
     "knownSinceSource": "https://japan.cnet.com/article/35017258/",
@@ -92852,13 +93011,14 @@
       "interpretation": "なし"
     },
     "after": {
-      "event": "休止",
-      "fate": "休止中",
-      "asOf": "2026-10"
+      "event": "「ケンコーコム 楽天市場店」を「楽天24 ヘルスケア館」に改称",
+      "fate": "同一サービス継続（運営会社が変更）",
+      "asOf": "2026-12"
     },
     "resumedAt": "2013-01",
-    "endReasonCaveat": "2009年6月に省令で販売を休止し、2013年1月の最高裁判決を受けて再開した。再開後の、いまの提供状況は確認できていない。",
-    "endReasonCaveatLocked": true
+    "endReasonCaveat": "いまの店舗（楽天24 ヘルスケア館）の販売者は楽天グループ株式会社で、第1類医薬品の購入の手続きも載っている。ケンコーコムの名前での提供は2022年2月に終わった。",
+    "endReasonCaveatLocked": true,
+    "successor": "楽天グループ株式会社「楽天24 ヘルスケア館」"
   },
   {
     "id": "b-2ce3ab3f",
@@ -99739,10 +99899,10 @@
     "company": "CureApp",
     "companyId": "2011101070788",
     "category": "disease-management-program",
-    "description": "保険適用の高血圧治療補助アプリ（CureApp HT）を終えた患者が記録を引き継ぎ、期間の制限なく血圧・体調などを記録できる無料アプリ。2026年6月に機能を後継の「CureApp 血圧」（血圧手帳モード）へ統合して移行の案内を始め、2026年10月に全サービスを終えると発表した。2026年11月時点でアプリの配信は続いており、終了の実施は確かめられていない。",
+    "description": "保険適用の高血圧治療補助アプリ（CureApp HT）を終えた患者が記録を引き継ぎ、期間の制限なく血圧・体調などを記録できた無料アプリ。2026年6月に機能を後継の「CureApp 血圧」（血圧手帳モード）へ統合して移行の案内を始め、10月に全サービスを終えると発表した。",
     "hp": "https://cureapp.co.jp/",
     "startedYear": 2023,
-    "status": "不明",
+    "status": "統合",
     "startedAt": "2023-09",
     "startBasis": "リリース（2023年9月中旬の予定と 2023-08-29 の発表に記載）",
     "sources": [
@@ -99750,11 +99910,11 @@
       "https://prtimes.jp/main/html/rd/p/000000272.000015777.html"
     ],
     "type": "lifestyle-disease-app",
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "endReasons": [
       "service-restructuring"
     ],
-    "successor": "2026-06-01 に CureApp HT を「CureApp 血圧」に改称し、誰でも無料で使える非医療機器の「血圧手帳モード」を統合。スマート血圧記録の機能は CureApp 血圧へ統合され、2026-10 に全サービス終了と発表（終了の実施は未確認）。",
+    "successor": "株式会社CureApp「CureApp 血圧」",
     "formerName": "治療アプリ完了後の血圧管理サービス「スマート血圧」",
     "milestones": [
       {
@@ -99774,9 +99934,9 @@
     "after": {
       "event": "サービス統合",
       "fate": "別サービスへ移行",
-      "asOf": "2026-11-19",
+      "asOf": "2026-12-02",
       "sourceDate": "2026-07",
-      "note": "2026-10 終了予定と発表。終了の実施は未確認"
+      "note": "2026年10月の全サービス終了と発表。2026-12-02 に CureApp の日本向けアプリ一覧に「スマート血圧記録」が無く、「CureApp 血圧」があることを確かめた"
     },
     "pastEvents": [
       {
@@ -99784,7 +99944,8 @@
         "text": "2026年10月の全サービス終了と、CureApp 血圧（旧 CureApp HT）への移行を発表（終了の実施は未確認）",
         "source": "https://prtimes.jp/main/html/rd/p/000000272.000015777.html"
       }
-    ]
+    ],
+    "endedAt": "2026-10"
   },
   {
     "id": "b-5c57381d",
@@ -100877,10 +101038,10 @@
     "company": "emol株式会社",
     "companyId": "5010501043871",
     "category": "mental-health",
-    "description": "在宅勤務のチーム向けに、AIを使って社内外の悩みを共有し、メンバーの心の状態にアプローチするリモートオフィス型のメンタルケアSaaS。IT導入補助金の対象ツールにも認定された。",
+    "description": "在宅勤務のチーム向けに、AIを使って社内外の悩みを共有し、メンバーの心の状態にアプローチするリモートオフィス型のメンタルケアSaaS。IT導入補助金の対象ツールにも認定された。2021年9月にサービス終了が告知された。",
     "hp": "https://emol.jp/",
     "startedYear": 2019,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2019-12-02",
     "startBasis": "β版リリース（プレスリリース）",
     "milestones": [
@@ -100888,6 +101049,11 @@
         "date": "2020-05-07",
         "text": "正式版をリリース",
         "source": "https://prtimes.jp/main/html/rd/p/000000003.000043787.html"
+      },
+      {
+        "date": "2021-09-01",
+        "text": "運営会社がサービス終了を告知（終了日は書かれていない）",
+        "source": "https://emol.jp/news"
       }
     ],
     "endReasons": [
@@ -100897,10 +101063,24 @@
       "https://prtimes.jp/main/html/rd/p/000000003.000043787.html",
       "https://prtimes.jp/companyrdf.php?company_id=43787",
       "https://emol.jp/",
-      "https://prtimes.jp/main/html/rd/p/000000001.000043787.html"
+      "https://prtimes.jp/main/html/rd/p/000000001.000043787.html",
+      "https://emol.jp/news"
     ],
     "type": "mental-corporate-eap",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "after": {
+      "event": "提供を終了",
+      "fate": "提供終了",
+      "asOf": "2026-12"
+    },
+    "endReasonNote": "運営会社は2021年9月にサービス終了を知らせたが、終了日と理由は書いていない。",
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "理由を確認できていない",
+      "interpretation": "なし"
+    }
   },
   {
     "id": "b-80083ade",
@@ -103255,10 +103435,10 @@
     "company": "スペシャリスト・ドクターズ株式会社",
     "companyId": "8010401094698",
     "category": "medical-management-support",
-    "description": "公開データなどから病院・診療所の外来患者数や、病診・病病連携での患者の流れを推計・地図化する分析サービス。新機能「WhytPlot MAP」をβ公開した。",
+    "description": "公開データなどから病院・診療所の外来患者数や、病診・病病連携での患者の流れを推計・地図化する分析サービス。新機能「WhytPlot MAP」をβ公開した。いまは Hatch Healthcare が、DPCデータと公開データの分析ツールとして提供している。",
     "hp": "https://www.specialist-doctor.com/",
     "startedYear": null,
-    "status": "不明",
+    "status": "提供中",
     "knownSince": "2017-08",
     "milestones": [
       {
@@ -103267,15 +103447,14 @@
         "source": "https://prtimes.jp/main/html/rd/p/000000015.000025604.html"
       }
     ],
-    "endReasons": [
-      "unknown"
-    ],
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000009.000025604.html",
-      "https://prtimes.jp/main/html/rd/p/000000015.000025604.html"
+      "https://prtimes.jp/main/html/rd/p/000000015.000025604.html",
+      "https://www.hatch-healthcare.co.jp/",
+      "https://whytplot.jp/lp/inquiry/"
     ],
     "type": "hospital-management-bi",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12"
   },
   {
     "id": "b-2f204405",
@@ -103763,21 +103942,46 @@
     "company": "株式会社ninpath",
     "companyId": "3010401151454",
     "category": "insuarance",
-    "description": "コロナ禍で不妊治療に通院する人向けに、新型コロナ感染時の治療中断などに備える少額短期保険。第一スマート少額短期保険から提供された。",
+    "description": "コロナ禍で不妊治療に通院する人向けに、新型コロナ感染時の治療中断などに備えた少額短期保険。第一スマート少額短期保険の特定感染症保険として提供され、2022年に販売と更新が止まった。",
     "hp": "https://ninpath.com/",
     "startedYear": 2021,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2021-05-21",
     "startBasis": "リリース（プレスリリース）",
     "endReasons": [
-      "unknown"
+      "demand-market"
     ],
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000014.000055467.html",
-      "https://ninpath.com/"
+      "https://ninpath.com/",
+      "https://dsmart-ins.com/info/post_291/",
+      "https://dsmart-ins.com/info/post_333/"
     ],
     "type": "medical-life-insurance",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "endedAt": "2022-10",
+    "after": {
+      "event": "販売と契約更新を停止",
+      "fate": "提供終了",
+      "asOf": "2026-12",
+      "note": "引受保険会社の第一スマート少額短期保険が、2022年7〜8月に新規販売、10月1日から契約の更新を止めた"
+    },
+    "endReasonNote": "引受保険会社は、新型コロナウイルス感染症のこれまでの感染状況を踏まえて販売と更新を止めると告知した（ninpath の名前を挙げた告知はない）。",
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "新型コロナウイルス感染症のこれまでの感染状況を踏まえ（引受保険会社）"
+    },
+    "milestones": [
+      {
+        "date": "2022-07-11",
+        "text": "引受保険会社が特定感染症保険の販売停止を告知。提携先経由の販売も順次止め、2022年10月1日から契約の更新も停止",
+        "source": "https://dsmart-ins.com/info/post_291/"
+      }
+    ]
   },
   {
     "id": "b-9200e1cf",
@@ -104993,7 +105197,7 @@
     "description": "治療用アプリやクラウド対応機器などで医療機器ビジネスに参入したい企業に代わり、医療機器承認・認証の準備から市場供給までのプロセスを代行するサービス。",
     "hp": "https://doctors-inc.jp/doctors-hub/",
     "startedYear": 2023,
-    "status": "不明",
+    "status": "提供中",
     "startedAt": "2023-07-12",
     "startBasis": "提供開始（プレスリリース）",
     "sources": [
@@ -105001,9 +105205,8 @@
       "https://doctors-inc.jp/doctors-hub/"
     ],
     "type": "regulatory-strategy-consulting",
-    "updatedAt": "2026-11",
-    "formerName": "Doctors Cloud MD",
-    "endReasonCaveat": "「Doctors Cloud MD」の名称のサービスは公式サイトで確認できず、機能は Doctors Hub の「医療機器認証取得支援」として掲載（統合・改称の発表は見つかっていない）"
+    "updatedAt": "2026-12",
+    "formerName": "Doctors Cloud MD"
   },
   {
     "id": "b-02d9adfe",
@@ -106288,20 +106491,43 @@
     "company": "株式会社Arblet",
     "companyId": "7012701013941",
     "category": "personal-health-record",
-    "description": "脳卒中を経験した人だけが参加できるSNSアプリ。リハビリや生活の悩みを当事者どうしで共有し支え合える。",
+    "description": "脳卒中を経験した人だけが参加できたSNSアプリ。リハビリや生活の悩みを当事者どうしで共有し支え合う場で、2023年1月31日に終了した。",
     "hp": "https://www.arblet.com/",
     "startedYear": 2022,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2022-02-16",
     "startBasis": "提供開始（プレスリリース）",
     "endReasons": [
-      "unknown"
+      "demand-market"
     ],
     "sources": [
-      "https://prtimes.jp/main/html/rd/p/000000006.000078525.html"
+      "https://prtimes.jp/main/html/rd/p/000000006.000078525.html",
+      "https://www.arblet.com/news/8EBispkIqecw29zX4FDZ"
     ],
     "type": "patient-community-app",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "endedAt": "2023-01-31",
+    "after": {
+      "event": "提供を終了",
+      "fate": "提供終了",
+      "asOf": "2026-12"
+    },
+    "endReasonNote": "運営会社は「ご利用の状況等を鑑みて」サービスを終えると告知した。",
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "ご利用の状況等を鑑みて"
+    },
+    "milestones": [
+      {
+        "date": "2022-12-30",
+        "text": "アプリストアからのダウンロード提供を終了（サービス終了は2023-01-31）",
+        "source": "https://www.arblet.com/news/8EBispkIqecw29zX4FDZ"
+      }
+    ]
   },
   {
     "id": "b-9dd0ec4a",
@@ -110468,14 +110694,14 @@
   },
   {
     "id": "b-99b4dacd",
-    "name": "糖尿病AIアプリ「dAlbet」",
+    "name": "糖尿病AIアプリ「dAIbet」",
     "company": "メディカル・データ・ビジョン株式会社",
     "companyId": "7010001087640",
     "category": "disease-management-program",
-    "description": "糖尿病の人向けに、AIを活用して日々の療養や生活改善を支援するスマートフォンアプリ。MDVが2022年7月にリリースした。",
+    "description": "糖尿病の人向けに、AIを活用して日々の療養や生活改善を支援したスマートフォンアプリ。MDVが2022年7月にリリースし、2023年6月20日に提供を終えた。",
     "hp": "https://www.mdv.co.jp/",
     "startedYear": 2022,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2022-07",
     "startBasis": "会社沿革「糖尿病AIアプリ『dAlbet』をリリース」",
     "endReasons": [
@@ -110484,10 +110710,37 @@
     "sources": [
       "https://www.mdv.co.jp/company/history.html",
       "https://prtimes.jp/main/html/rd/p/000000045.000089368.html",
-      "https://www.mdv.co.jp/"
+      "https://www.mdv.co.jp/",
+      "https://www.mdv.co.jp/press/2021/detail_1627.html",
+      "https://www.mdv.co.jp/news/2023/detail_2017.html"
     ],
     "type": "lifestyle-disease-app",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "endedAt": "2023-06-20",
+    "after": {
+      "event": "提供を終了",
+      "fate": "提供終了",
+      "asOf": "2026-12"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "理由を確認できていない",
+      "interpretation": "なし"
+    },
+    "milestones": [
+      {
+        "date": "2021-11-29",
+        "text": "2型糖尿病AI「dAIbet」の利用受付を開始",
+        "source": "https://www.mdv.co.jp/press/2021/detail_1627.html"
+      },
+      {
+        "date": "2023-05-19",
+        "text": "2023年6月20日正午でサービスを終えると告知",
+        "source": "https://www.mdv.co.jp/news/2023/detail_2017.html"
+      }
+    ]
   },
   {
     "id": "b-5cc760a9",
@@ -116770,20 +117023,42 @@
     "company": "株式会社メディエイド",
     "companyId": "5010001091611",
     "category": "personal-health-record",
-    "description": "食事の内容を記録して栄養バランスやカロリーを管理できる個人向けのスマホアプリ。患者向けサービス「ライフパレット」シリーズのアプリとして出した。",
+    "description": "食事の内容を記録して栄養バランスやカロリーを管理できた個人向けのスマホアプリ。患者向けサービス「ライフパレット」シリーズのアプリとして出し、2017年3月末に終えた。",
     "hp": "https://mediaid.co.jp/",
     "startedYear": 2013,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2013-09",
     "startBasis": "会社沿革「ライフパレット食ノート」リリース",
     "endReasons": [
       "unknown"
     ],
     "sources": [
-      "https://mediaid.co.jp/company/"
+      "https://mediaid.co.jp/company/",
+      "https://mediaid.co.jp/news/20170201/"
     ],
     "type": "diet-log-app",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "endedAt": "2017-03",
+    "successor": "同社の新アプリ「食事パレット」（移行先として案内）",
+    "after": {
+      "event": "提供を終了",
+      "fate": "別サービスへ移行",
+      "asOf": "2026-12"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "理由を確認できていない",
+      "interpretation": "なし"
+    },
+    "milestones": [
+      {
+        "date": "2017-02-01",
+        "text": "2017年3月末でサービスを終えると告知。食事管理は新アプリ「食事パレット」へ移るよう案内",
+        "source": "https://mediaid.co.jp/news/20170201/"
+      }
+    ]
   },
   {
     "id": "b-a9e5877d",
@@ -118603,21 +118878,44 @@
     "company": "株式会社ジースポート",
     "companyId": "9010501021782",
     "category": "recruting-solutions",
-    "description": "筋肉・骨格などの機能解剖を3DCGで動かしながら学べる、理学療法士・柔道整復師・トレーナーや学生向けの教育用ソフト。運動科学の研究成果をもとに作った。",
+    "description": "筋肉・骨格などの機能解剖を3DCGで動かしながら学べた、理学療法士・柔道整復師・トレーナーや学生向けの教育用ソフト。運動科学の研究成果をもとに作り、2019年10月末に販売とサポートを終えた。",
     "hp": "",
     "startedYear": 2006,
-    "status": "不明",
+    "status": "終了",
     "startedAt": "2006-04",
     "startBasis": "会社沿革「3DCG機能解剖学ソフト『解体演書』リリース」",
     "endReasons": [
-      "unknown"
+      "other-stated"
     ],
     "sources": [
       "https://www.gsport.co.jp/company/history/",
-      "https://www.gsport.co.jp/"
+      "https://www.gsport.co.jp/",
+      "https://www.gsport.co.jp/news/20190930/"
     ],
     "type": "healthcare-worker-education",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "endedAt": "2019-10",
+    "after": {
+      "event": "販売とサポートを終了",
+      "fate": "提供終了",
+      "asOf": "2026-12"
+    },
+    "endReasonNote": "運営会社は「一定の役割を果した」と判断して販売とサポートを終えると告知した。Windows 10 や最新の Flash Player には対応していないとの注記もあった。",
+    "endReasonInfo": {
+      "sources": [
+        "会社発表"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "一定の役割を果したと判断"
+    },
+    "milestones": [
+      {
+        "date": "2019-09-30",
+        "text": "2019年10月末で販売とサポートを終えると告知",
+        "source": "https://www.gsport.co.jp/news/20190930/"
+      }
+    ]
   },
   {
     "id": "b-3ce0c587",
@@ -137265,23 +137563,29 @@
     "company": "株式会社サプリム",
     "companyId": "5010401166632",
     "category": "medical-device",
-    "description": "ソニーの姿勢推定技術とAIで、理学療法に基づくトレーニングを自宅で正しく行えるよう支援するアプリ。脳梗塞リハビリ施設との共同サービスも行う。",
+    "description": "ソニーの姿勢推定技術とAIで、理学療法に基づくトレーニングを自宅で正しく行えるよう支援するアプリ。脳梗塞リハビリ施設との共同サービスも行う。アプリの名前は「毎日運動 FitPoint」を経て、いまは「Tune Life」。",
     "hp": "",
     "startedYear": 2022,
-    "status": "不明",
+    "status": "提供中",
     "startedAt": "2022-10-05",
     "startBasis": "提供を確認できる最古の自社発表（共同サービス開始の発表）",
-    "endReasons": [
-      "unknown"
-    ],
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000003.000102259.html",
       "https://www.sapplym.com/",
       "https://prtimes.jp/companyrdf.php?company_id=102259",
-      "https://prtimes.jp/main/html/rd/p/000000002.000102259.html"
+      "https://prtimes.jp/main/html/rd/p/000000002.000102259.html",
+      "https://apps.apple.com/jp/app/id1616453324",
+      "https://lp.rehakatsu.com/"
     ],
     "type": "rehab-robotics-prosthetics",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "milestones": [
+      {
+        "date": "2025-12-15",
+        "text": "App Store のアプリ（URL名「毎日運動リハカツ」）の名前を「Tune Life」に変更（それまでの名前は「毎日運動 FitPoint」）",
+        "source": "https://apps.apple.com/jp/app/id1616453324"
+      }
+    ]
   },
   {
     "id": "b-79406c33",
@@ -137472,24 +137776,30 @@
   {
     "id": "b-cbbdac7c",
     "name": "キャラクターOS「キャラミクス」",
-    "company": "",
+    "company": "株式会社リモア",
     "category": "sleep",
-    "description": "推しキャラクターとの関係を通じて、睡眠などの生活習慣の改善を促すサービス。",
+    "description": "推しキャラクターとの関係を通じて、睡眠などの生活習慣の改善を促す開発中のサービス。株式会社リモアが2026年6月に始動を発表し、アプリは同年秋のリリース予定とした。",
     "hp": "",
     "startedYear": null,
-    "status": "不明",
-    "endReasons": [
-      "unknown"
-    ],
+    "status": "準備中",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000005.000179521.html",
       "https://prtimes.jp/main/html/rd/p/000000002.000179521.html",
       "https://prtimes.jp/main/html/rd/p/000000008.000179521.html",
       "https://charamix.jp",
-      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011001163416"
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011001163416",
+      "https://rimoa.jp/"
     ],
     "type": "sleep-app-insomnia-dtx",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "stage": "開発中",
+    "milestones": [
+      {
+        "date": "2026-06-15",
+        "text": "プロジェクト「キャラミクス」の始動を発表。アプリは2026年秋にリリース予定",
+        "source": "https://prtimes.jp/main/html/rd/p/000000005.000179521.html"
+      }
+    ]
   },
   {
     "id": "b-43fb835a",
@@ -137788,15 +138098,12 @@
     "company": "株式会社Medeco",
     "companyId": "3011001124081",
     "category": "doctor-network",
-    "description": "整形外科の診療で必要な知識を手早く確かめられる医療者向けアプリ。公開2か月で医療者ユーザー1,000人を超えた。",
+    "description": "整形外科の診療で必要な知識を手早く確かめられる医療者向けアプリ。公開2か月で医療者ユーザー1,000人を超えた。いまは医学教育アプリ「Medeco Pro」の中で提供されている。",
     "hp": "",
     "startedYear": 2023,
-    "status": "不明",
+    "status": "提供中",
     "startedAt": "2023-11-29",
     "startBasis": "公開の発表（株式会社Medecoのプレスリリース）",
-    "endReasons": [
-      "unknown"
-    ],
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000005.000100336.html",
       "https://prtimes.jp/companyrdf.php?company_id=100336",
@@ -137804,7 +138111,7 @@
       "https://apps.apple.com/jp/app/medeco/id6768851033"
     ],
     "type": "doctor-clinical-ai-app",
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "milestones": [
       {
         "date": "2024-04-01",
@@ -137815,6 +138122,11 @@
         "date": "2024-04-22",
         "text": "ユーザー数2,000名を突破と発表",
         "source": "https://prtimes.jp/companyrdf.php?company_id=100336"
+      },
+      {
+        "date": "2026-09",
+        "text": "Medeco Pro の登録医療者が5,500名を超えたと公表（2026年9月時点）",
+        "source": "https://medeco.io/pro.html"
       }
     ]
   },
@@ -138189,18 +138501,16 @@
     "company": "株式会社RelaSeed",
     "companyId": "7290801032660",
     "category": "nursing",
-    "description": "面談で聞き取った内容から、利用者の生きがいを起点にしたケアプランの作成をAIで支えるケアマネジャー向けアプリ。",
+    "description": "面談で聞き取った内容から、利用者の生きがいを起点にしたケアプランの作成をAIで支える、ケアマネジャー向けの提供予定のアプリ。2027年1月にβ版を出す予定で、先に使う事業所を募っている。",
     "hp": "",
     "startedYear": null,
-    "status": "不明",
-    "endReasons": [
-      "unknown"
-    ],
+    "status": "準備中",
     "sources": [
       "https://relaseed.co.jp/"
     ],
     "type": "care-record-careplan-software",
-    "updatedAt": "2026-11"
+    "updatedAt": "2026-12",
+    "stage": "発売予定"
   },
   {
     "id": "b-d33a7bc0",
@@ -138451,20 +138761,29 @@
     "company": "エクスメディオ",
     "companyId": "5490001007866",
     "hp": "",
-    "updatedAt": "2026-11",
+    "updatedAt": "2026-12",
     "id": "b-f122a5f2",
     "name": "和風PubMed α（PubMed論文の日本語検索・アブストラクト和訳）",
     "type": "doctor-education-media",
     "category": "doctor-network",
-    "description": "ヒポクラ（Web版）の機能として、PubMedの論文を日本語のキーワードで検索し、タイトルとアブストラクトを日本語で表示する医師向けサービス。論文探しにかかる時間を短くすることを狙った。",
-    "status": "不明",
+    "description": "ヒポクラ（Web版）の機能として、PubMedの論文を日本語のキーワードで検索し、タイトルとアブストラクトを日本語で表示する医師向けサービス。2017年12月に名前を「Bibgraph」に変え、いまも提供されている。",
+    "status": "提供中",
     "startedAt": "2017-07-24",
     "startedYear": 2017,
     "startBasis": "提供開始日（同社プレスリリース）",
     "sources": [
-      "https://prtimes.jp/main/html/rd/p/000000013.000015530.html"
+      "https://prtimes.jp/main/html/rd/p/000000013.000015530.html",
+      "https://prtimes.jp/main/html/rd/p/000000020.000015530.html",
+      "https://bibgraph.hpcr.jp/"
     ],
-    "note": "今も提供しているかは未確認"
+    "note": "今も提供しているかは未確認",
+    "milestones": [
+      {
+        "date": "2017-12-07",
+        "text": "スマホ・タブレットにも対応して作り直し、サービス名を「和風PubMed α」から「Bibgraph」に変更",
+        "source": "https://prtimes.jp/main/html/rd/p/000000020.000015530.html"
+      }
+    ]
   },
   {
     "company": "FrontAct株式会社",

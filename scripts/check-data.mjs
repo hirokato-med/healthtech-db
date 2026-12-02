@@ -58,6 +58,7 @@ add(must, '終了予定の形がおかしい（kind・date が必要、status �
 // 止まったあとのサービスの扱い（after.fate）は決まった選択肢だけ（止まった事業のページの内訳の合計が全体と合うように）。詳しい事情は after.note に
 const FATES = ['同一サービス継続（運営会社が変更）', '別サービスへ移行', '一部継続', '提供終了', '休止中', '未確認'];
 add(must, 'その後のサービスの扱い（after.fate）が決まった選択肢にない', services.filter((s) => s.after && !FATES.includes(s.after.fate)));
+add(must, '止まった理由の記載（endReasonInfo.stated）が決まった選択肢にない', services.filter((s) => s.endReasonInfo && !['明示あり', '経過だけ', '非公表（会社が明示）', '理由を確認できていない'].includes(s.endReasonInfo.stated)));
 // 日付の書式：YYYY・YYYY-MM・YYYY-MM-DD 以外（「2024-秋」「1960年代」など）は画面でそのまま出るので知らせる
 add(want, '開始日・終了日の書式が YYYY／YYYY-MM／YYYY-MM-DD でない', services.filter((s) => [s.startedAt, s.endedAt, s.knownSince].some((d) => d && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(d))));
 add(must, '一時停止なのに status が「休止」でない', services.filter((s) => s.suspension?.temporary && !s.suspension.resumedAt && s.status !== '休止'));
