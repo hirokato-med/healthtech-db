@@ -2670,7 +2670,7 @@
       },
       {
         "date": "2026-10",
-        "text": "サービスドメイン（port-medical.jp）は名前解決できない状態。Wayback Machineの最終保存は2026年2月（旧ドメインportmedical.jpは2017年9月が最終）"
+        "text": "サービスドメイン（port-medical.jp）につながらない状態。Wayback Machineの最終保存は2026年2月（旧ドメインportmedical.jpは2017年9月が最終）"
       }
     ],
     "endReasons": [
@@ -3647,7 +3647,7 @@
       },
       {
         "date": "2026-10",
-        "text": "サービスのURL（medical.yahoo.co.jp/soudan/）のドメインが名前解決できない状態（当方確認）"
+        "text": "サービスのURL（medical.yahoo.co.jp/soudan/）につながらない状態"
       }
     ],
     "endReasons": [
@@ -4128,7 +4128,7 @@
     "endReasons": [
       "unknown"
     ],
-    "endReasonNote": "「期間限定」として始まったが、終了の告知や利用実績は見つからない。サービスサイト egairai.jp は2026-11-19に名前解決できず、JPRS WHOIS にも登録情報がない（終了を示す資料ではない）。",
+    "endReasonNote": "「期間限定」として始まったが、終了の告知や利用実績は見つからない。サービスサイト egairai.jp は2026-11-19につながらず、JPRS WHOIS にも登録情報がない（終了を示す資料ではない）。",
     "lessons": "コロナ特例に合わせて立ち上がった時限型の支援で、特例とともに役目を終えたとみられる。",
     "sources": [
       "https://carenet.co.jp/.assets/IR_20200417-4.pdf"
@@ -17646,7 +17646,7 @@
       },
       {
         "date": "2026-10",
-        "text": "CARADAの公式サイトに健康相談の案内は見当たらない（当方確認）"
+        "text": "CARADAの公式サイトに健康相談の案内は見当たらない"
       }
     ],
     "sources": [
@@ -17831,7 +17831,7 @@
       },
       {
         "date": "2026-10",
-        "text": "公式サイトは導入医療機関でのオンライン診療のみを案内しており、予約相談の記載はない（当方確認）"
+        "text": "公式サイトは導入医療機関でのオンライン診療のみを案内しており、予約相談の記載はない"
       }
     ],
     "endReasons": [
@@ -25970,16 +25970,16 @@
     "company": "Trainy",
     "companyId": "7011001102397",
     "category": "direct-to-consumer",
-    "description": "会社サイトに掲載。サービスサイトtrainy.jpは2026-10時点で名前解決できず",
+    "description": "Trainy が開発していた、ダイエットを支援するパーソナルトレーナーのサービス。会社サイトではモニターと管理栄養士を募集中としていたが、サービスサイトにはつながらず、いまの状況は分からない。",
     "hp": "http://trainy.jp",
     "startedYear": null,
-    "status": "準備中",
+    "status": "不明",
     "sources": [
-      "http://trainy.jp"
+      "http://trainy.jp",
+      "http://trainy.co.jp/"
     ],
-    "updatedAt": "2026-10",
-    "type": "d2c-diet-coaching",
-    "stage": "実証・臨床試験中"
+    "updatedAt": "2026-12",
+    "type": "d2c-diet-coaching"
   },
   {
     "id": "b-c9ccdd4c",
@@ -105933,7 +105933,7 @@
     ],
     "type": "telemedicine-direct-to-patient",
     "updatedAt": "2026-11",
-    "endReasonNote": "終了の告知は見つからない。ネクイノのサービス紹介に掲載がなく、サービスサイト sumashin.com は2026-11-19に名前解決できない（ドメインの登録は有効で、失効ではない）。"
+    "endReasonNote": "終了の告知は見つからない。ネクイノのサービス紹介に掲載がなく、サービスサイト sumashin.com は2026-11-19につながらない（ドメインの登録は有効で、失効ではない）。"
   },
   {
     "id": "b-d715968c",

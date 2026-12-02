@@ -61,6 +61,12 @@ add(must, 'その後のサービスの扱い（after.fate）が決まった選�
 // 日付の書式：YYYY・YYYY-MM・YYYY-MM-DD 以外（「2024-秋」「1960年代」など）は画面でそのまま出るので知らせる
 add(want, '開始日・終了日の書式が YYYY／YYYY-MM／YYYY-MM-DD でない', services.filter((s) => [s.startedAt, s.endedAt, s.knownSince].some((d) => d && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(d))));
 add(must, '一時停止なのに status が「休止」でない', services.filter((s) => s.suspension?.temporary && !s.suspension.resumedAt && s.status !== '休止'));
+// 画面に出る会社の説明（資金調達は画面に出る回ごとの注記と累計の注記だけ。会社ごとの note は出ない）・提携と資金調達の注記に、作業の言葉（ファイル名・内部の一覧・リストの出どころ）を残さない
+const INTERNAL = /要確認|\.json|一覧メモ|頃の一覧|一覧では創薬|投資家ページに出|DBでは|DBの[a-z]|DB の記録|STARTUP DB|INITIALでは|リストでは|リストの(?:URL|出典|日付|約|\d)|名前解決|当方確認|スタートアップDB/;
+add(must, '会社の説明・沿革に作業の言葉が残っている', companies.filter((c) => INTERNAL.test(`${c.description ?? ''} ${c.overview ?? ''} ${JSON.stringify(c.history ?? '')} ${c.ended?.note ?? ''} ${JSON.stringify(c.profile ?? '')}`)), (c) => `${c.id} ${c.name}`);
+add(must, '事業の説明・経緯に作業の言葉が残っている', services.filter((s) => INTERNAL.test(`${s.description} ${s.endReasonNote ?? ''} ${s.endReasonCaveat ?? ''} ${s.stageNote ?? ''} ${JSON.stringify(s.milestones ?? '')} ${JSON.stringify(s.after ?? '')}`)));
+add(must, '提携の注記に作業の言葉が残っている', read('partnerships.json').filter((p) => INTERNAL.test(p.note ?? '')), (p) => `${p.from} × ${p.to}：${p.note.slice(0, 40)}`);
+add(must, '資金調達の注記に作業の言葉が残っている', Object.entries(read('fundings.json')).flatMap(([id, v]) => [...(Array.isArray(v) ? v : [...(v.rounds ?? []), v.total ?? {}])].filter((r) => INTERNAL.test(r.note ?? '')).map((r) => ({ id, note: r.note }))), (r) => `${r.id} ${r.note.slice(0, 40)}`);
 add(must, '会社の説明文に「上場企業」とあるのに上場区分が「上場」でない（上場廃止の時期を書く）', companies.filter((c) => /上場企業|上場している/.test(c.description ?? '') && !/上場廃止|元上場/.test(c.description ?? '') && c.exit !== '上場'), (c) => `${c.id} ${c.name}（${c.exit}）`);
 
 // 確かめたい（デジタルヘルスの中心を先に並べる）
