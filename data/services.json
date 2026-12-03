@@ -64070,7 +64070,8 @@
       "https://www.nihon-ma.co.jp/news/20260814_7061-9/"
     ],
     "type": "home-medical-hospice-housing",
-    "updatedAt": "2026-10"
+    "updatedAt": "2026-10",
+    "companyId": "7021001046932"
   },
   {
     "id": "b-1ca1bc5f",
@@ -139041,5 +139042,702 @@
         "source": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/671303_304ADBZI00092000_1_01_02"
       }
     ]
+  },
+  {
+    "id": "b-b31cb6e6",
+    "name": "家庭用耳鳴り治療機器「Cleanhearing Sono」",
+    "company": "Cleanhearing株式会社",
+    "category": "medical-device",
+    "description": "耳鳴りに悩む人が自宅で使う家庭用医療機器。パルス電磁刺激で耳鳴りの原因に働きかけ、欧州でクラスIIa医療機器の認証を得て、英国・欧州で販売とレンタル（2〜6か月）を行う。",
+    "hp": "https://www.cleanhearing.com/",
+    "startedYear": 2021,
+    "status": "提供中",
+    "companyId": "7130001059859",
+    "startedAt": "2021",
+    "startBasis": "英国・欧州で販売開始（公式サイト沿革「May- Dec. 2021」）",
+    "startSource": "https://www.cleanhearing.com/our-story/",
+    "milestones": [
+      {
+        "date": "2021-02",
+        "text": "EN ISO 13485認証とクラスIIa医療機器の承認を取得",
+        "source": "https://www.cleanhearing.com/our-story/"
+      },
+      {
+        "date": "2023-01",
+        "text": "南アフリカ保健製品規制庁（SAHPRA）が耳鳴り治療機器として承認",
+        "source": "https://www.cleanhearing.com/our-story/"
+      }
+    ],
+    "sources": [
+      "https://www.cleanhearing.com/",
+      "https://www.cleanhearing.com/our-story/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "therapeutic-devices-supplies"
+  },
+  {
+    "id": "b-b0755ced",
+    "name": "医療画像ビューワ「RI View」",
+    "company": "株式会社Realmedia Lab.",
+    "category": "medical-image",
+    "description": "PET・CT・MRIなど多様なDICOM画像を表示するビューワ。読影専門医と共同開発し、PETとCTの重ね合わせ表示や計測、医師所見の付与、診断支援ソフトの結果の重畳表示に対応する。",
+    "hp": "https://www.realmedialab.com/products/index.php#riv",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "7020001043056",
+    "knownSince": "2016-02",
+    "knownSinceSource": "https://www.realmedialab.com/products/rmviewerCatJp.pdf",
+    "milestones": [],
+    "sources": [
+      "https://www.realmedialab.com/products/",
+      "https://www.realmedialab.com/products/rmviewerCatJp.pdf"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "imaging-processing-software"
+  },
+  {
+    "id": "b-763a3724",
+    "name": "がん診断支援ソフト「RM PET/CT Diag. Engine」",
+    "company": "株式会社Realmedia Lab.",
+    "category": "medical-image",
+    "description": "全身のPET-CT画像からがんの疑いがある領域を独自のアルゴリズムで自動抽出し、RI View上に重ねて示す診断支援ソフト（RI Viewの別売）。薬事未承認で、医師が読影の参考情報として使う前提の製品。",
+    "hp": "https://www.realmedialab.com/products/index.php#diage",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "7020001043056",
+    "knownSince": "2016-02",
+    "knownSinceSource": "https://www.realmedialab.com/products/rmviewerCatJp.pdf",
+    "milestones": [
+      {
+        "date": "2014-06",
+        "text": "JVCケンウッドと「診断支援システム(CAD) Project」を開始（2015年3月末に終了）",
+        "source": "https://www.realmedialab.com/company/"
+      },
+      {
+        "date": "2017-11",
+        "text": "「CT,MRI等の全身画像を用いたがん等重要疾病の診断支援システムの構築」が横浜市特区リーディング事業トライアル助成に採択",
+        "source": "https://www.realmedialab.com/company/"
+      },
+      {
+        "date": "2018-09",
+        "text": "PET・CT・MRI等の全身画像による診断支援システムの実証評価が横浜市リーディング事業助成金に採択",
+        "source": "https://www.realmedialab.com/company/"
+      }
+    ],
+    "sources": [
+      "https://www.realmedialab.com/products/",
+      "https://www.realmedialab.com/",
+      "https://www.realmedialab.com/products/rmviewerCatJp.pdf",
+      "https://www.realmedialab.com/company/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "imaging-diagnosis-ai"
+  },
+  {
+    "id": "b-dd90c08d",
+    "name": "福祉用具サービス事業者向けクラウドサービス",
+    "company": "株式会社ケアビジネスサポートシステム",
+    "category": "nursing",
+    "description": "福祉用具サービス事業者（ケアショップ）に業務用クラウドを提供する。上場大手企業がOEMとして販売し、全国約700社が利用する。クラウドを使いにくい事業者には事務処理代行、経営面ではコンサルティングや研修でも支える。",
+    "hp": "",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "2120101028158",
+    "milestones": [],
+    "sources": [
+      "https://www.city.sakai.lg.jp/shisei/toshi/nakamozu-innovation/sousyutu/innovation_case/carebusinesssupportsystem.html"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "care-record-careplan-software"
+  },
+  {
+    "id": "b-993d8e61",
+    "name": "長期持続型オキシトシン類縁体（自閉スペクトラム症治療薬候補「SSP-16-46601」「SSP-16-46603」）",
+    "company": "株式会社スカイシーファーマ",
+    "category": "pharma",
+    "description": "根本的な治療薬がない自閉スペクトラム症に向けて、北海道大学と金沢大学の研究成果をもとに長期持続型オキシトシン類縁体を開発する。CD38ノックアウトの自閉症モデルマウスで評価し、臨床試験の開始に向けて準備を進めている。",
+    "hp": "http://www.skyseapharma.com/pipelines",
+    "startedYear": null,
+    "status": "準備中",
+    "companyId": "6430001068673",
+    "stage": "研究開発中",
+    "milestones": [],
+    "sources": [
+      "http://www.skyseapharma.com/",
+      "http://www.skyseapharma.com/pipelines",
+      "http://www.skyseapharma.com/wp/wp-content/uploads/2020/07/20200706_News-Release.pdf"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "innovative-drug-maker"
+  },
+  {
+    "id": "b-fb123d87",
+    "name": "オキシトシン測定キット",
+    "company": "株式会社スカイシーファーマ",
+    "category": "pharma",
+    "description": "生体内の微量なオキシトシンを定量する免疫測定キット。自社で作った抗オキシトシンモノクローナル抗体を使い、コニカミノルタプレシジョンメディシンジャパンのSPFS技術を用いたキットの開発検討を進める。",
+    "hp": "http://www.skyseapharma.com/pipelines#kit",
+    "startedYear": null,
+    "status": "準備中",
+    "companyId": "6430001068673",
+    "stage": "開発中",
+    "milestones": [
+      {
+        "date": "2019-11-26",
+        "text": "自社開発の抗オキシトシンモノクローナル抗体の論文がJournal of Neuroendocrinologyに掲載",
+        "source": "http://www.skyseapharma.com/"
+      },
+      {
+        "date": "2020-07-06",
+        "text": "コニカミノルタプレシジョンメディシンジャパンとSPFS技術によるオキシトシン免疫測定キットの開発検討で委受託契約を締結",
+        "source": "http://www.skyseapharma.com/wp/wp-content/uploads/2020/07/20200706_News-Release.pdf"
+      }
+    ],
+    "sources": [
+      "http://www.skyseapharma.com/pipelines",
+      "http://www.skyseapharma.com/wp/wp-content/uploads/2020/07/20200706_News-Release.pdf",
+      "http://www.skyseapharma.com/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "life-science-tools"
+  },
+  {
+    "id": "b-25ac06b4",
+    "name": "酸化ストレスマーカーの受託検査（日本老化制御研究所）",
+    "company": "日研ザイル株式会社",
+    "category": "simple-inspection",
+    "description": "登録衛生検査所として、医療機関・企業・研究機関から尿や血清などの検体を受け、8-OHdGなどの酸化ストレスマーカーや抗酸化物質、老化関連ホルモン、ビタミン・ミネラルを研究用に測る受託分析サービス。",
+    "hp": "https://www.jaica.com/analysis.html",
+    "startedYear": 1998,
+    "status": "提供中",
+    "companyId": "6080401017547",
+    "startedAt": "1998",
+    "startBasis": "公式サイト会社概要の研究所沿革「1998年 登録衛生検査所として受託検査事業を開始」",
+    "startSource": "https://www.jaica.com/about_us.html",
+    "milestones": [
+      {
+        "date": "2015-05-15",
+        "text": "血清dROM／BAP試験の受託を開始",
+        "source": "https://www.jaica.com/"
+      },
+      {
+        "date": "2017-09-04",
+        "text": "血清の酸化還元電位分析を新項目に追加",
+        "source": "https://www.jaica.com/"
+      },
+      {
+        "date": "2025-08-04",
+        "text": "血清中アスタキサンチンの受託検査を開始",
+        "source": "https://www.jaica.com/news.html"
+      }
+    ],
+    "sources": [
+      "https://www.jaica.com/analysis.html",
+      "https://www.jaica.com/about_us.html",
+      "https://www.jaica.com/news.html",
+      "https://www.jaica.com/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "contract-lab-omics"
+  },
+  {
+    "id": "b-507b10a8",
+    "name": "酸化ストレスマーカー測定キット「8-OHdG Check」ほか研究用試薬",
+    "company": "日研ザイル株式会社",
+    "category": "pharma",
+    "description": "DNA酸化損傷マーカー8-OHdGを尿で測るELISAキットや血清・組織向けの「高感度8-OHdG Check」、脂質・タンパク質の酸化マーカー測定キット、抗体などを研究機関向けに開発・販売する研究用試薬事業。",
+    "hp": "https://www.jaica.com/products_dna.html",
+    "startedYear": 1990,
+    "status": "提供中",
+    "companyId": "6080401017547",
+    "startedAt": "1990",
+    "startBasis": "公式サイト会社概要の研究所沿革「1990年 DNA酸化マーカー 8-OHdG測定キットを発売」",
+    "startSource": "https://www.jaica.com/about_us.html",
+    "milestones": [
+      {
+        "date": "2003",
+        "text": "脂質酸化マーカーHEL測定キットを発売",
+        "source": "https://www.jaica.com/about_us.html"
+      },
+      {
+        "date": "2012",
+        "text": "タンパク質酸化マーカーのジチロシン測定キットを発売",
+        "source": "https://www.jaica.com/about_us.html"
+      }
+    ],
+    "sources": [
+      "https://www.jaica.com/products_dna.html",
+      "https://www.jaica.com/about_us.html"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "life-science-tools"
+  },
+  {
+    "id": "b-11af9ecc",
+    "name": "Pepper向け介護施設レクリエーションアプリ「りつこ式レクササイズ」",
+    "company": "フューブライト・コミュニケーションズ株式会社",
+    "category": "nursing",
+    "description": "介護施設でPepperが掛け声をかけ、入居者が合わせて体を動かすレクリエーションアプリ。余暇問題研究所の山崎律子氏が監修し、介護施設で実証実験を行っていた。",
+    "hp": "",
+    "startedYear": null,
+    "status": "不明",
+    "companyId": "4010001154716",
+    "knownSince": "2016-05-18",
+    "knownSinceSource": "https://www.amed.go.jp/koubo/02/01/0201C_00137.html",
+    "milestones": [
+      {
+        "date": "2016-05-18",
+        "text": "AMEDの平成28年度「ロボット介護機器開発に関する調査」で使うコミュニケーションロボット候補に選ばれた",
+        "source": "https://www.amed.go.jp/koubo/02/01/0201C_00137.html"
+      }
+    ],
+    "sources": [
+      "https://news.mynavi.jp/techplus/article/20160803-Pepper_biz/",
+      "https://www.amed.go.jp/koubo/02/01/0201C_00137.html"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "care-activity-dementia-program"
+  },
+  {
+    "id": "b-5d984834",
+    "name": "Pepper向け脳トレアプリ「いきいき脳体操」",
+    "company": "フューブライト・コミュニケーションズ株式会社",
+    "category": "nursing",
+    "description": "仙台放送の脳トレ番組「いきいき脳体操」をPepper用に作り替えたアプリ。介護施設でPepperが司会となり、高齢者が読み書き計算のゲームを大勢で解く認知症予防向けの内容で、仙台放送と共同で開発した。",
+    "hp": "",
+    "startedYear": null,
+    "status": "不明",
+    "companyId": "4010001154716",
+    "knownSince": "2015-11-29",
+    "knownSinceSource": "https://newswitch.jp/p/2804",
+    "milestones": [
+      {
+        "date": "2015-11",
+        "text": "ビジネス向けロボアプリのコンテスト「pepper innovation challenge 2015」で最優秀に選ばれた",
+        "source": "https://newswitch.jp/p/2804"
+      }
+    ],
+    "sources": [
+      "https://newswitch.jp/p/2804"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "care-activity-dementia-program"
+  },
+  {
+    "id": "b-8ca1f505",
+    "name": "抗体医薬製造用の抗体結合タンパク質「Protein A-R28」シリーズ",
+    "company": "プロテノバ株式会社",
+    "category": "pharma",
+    "description": "抗体医薬の精製工程で使うアルカリ耐性の抗体結合タンパク質を開発・製造し、ゲル担体メーカーに供給する。水酸化ナトリウムでの洗浄に耐え、抗体医薬の生産性向上に使われる。R40・Protein L-T36・R50へ品種を広げている。",
+    "hp": "https://www.protenova.com/pages/67/",
+    "startedYear": 2010,
+    "status": "提供中",
+    "companyId": "3480001005773",
+    "startedAt": "2010",
+    "startBasis": "公式サイト事業内容「Protein A-R28 は、2010年からゲル製造メーカーへ供給を開始しました」",
+    "startSource": "https://www.protenova.com/pages/67/",
+    "milestones": [
+      {
+        "date": "2012",
+        "text": "耐アルカリ高結合能型のProtein A-R40を製品化",
+        "source": "https://www.protenova.com/pages/67/"
+      },
+      {
+        "date": "2015",
+        "text": "アルカリ耐久型のProtein L-T36の供給を開始",
+        "source": "https://www.protenova.com/pages/67/"
+      },
+      {
+        "date": "2024",
+        "text": "抗体医薬用抗体結合タンパク質の開発・製造・販売でISO 9001を取得し、0.5M水酸化ナトリウム洗浄に耐えるProtein A-R50を開発",
+        "source": "https://www.protenova.com/pages/67/"
+      }
+    ],
+    "sources": [
+      "https://www.protenova.com/pages/67/",
+      "https://www.protenova.com/pages/22/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "life-science-tools"
+  },
+  {
+    "id": "b-b23fa7ec",
+    "name": "抗体精製用アフィニティーゲル担体「Ab-Capcher」",
+    "company": "プロテノバ株式会社",
+    "category": "pharma",
+    "description": "自社の抗体結合タンパク質Protein A-R28を高密度に固定化したゲル担体・磁気ビーズで、研究者がマウス・ラットなどの抗体を高純度で精製できるようにする研究支援製品。高結合型のExTraやプロテインL製品もそろえる。",
+    "hp": "https://www.protenova.com/pages/41/",
+    "startedYear": 2008,
+    "status": "提供中",
+    "companyId": "3480001005773",
+    "startedAt": "2008",
+    "startBasis": "公式サイト事業内容「Ab-Capcherを2008年に販売を開始しました」",
+    "startSource": "https://www.protenova.com/pages/67/",
+    "milestones": [
+      {
+        "date": "2011",
+        "text": "高結合型のAb-Capcher ExTraを発売",
+        "source": "https://www.protenova.com/pages/67/"
+      },
+      {
+        "date": "2018",
+        "text": "抗体精製用磁気ビーズAb-Capcher MAG2を発売",
+        "source": "https://www.protenova.com/pages/22/"
+      },
+      {
+        "date": "2020",
+        "text": "Protein L-Agarose MAG2を発売",
+        "source": "https://www.protenova.com/pages/22/"
+      }
+    ],
+    "sources": [
+      "https://www.protenova.com/pages/41/",
+      "https://www.protenova.com/pages/67/",
+      "https://www.protenova.com/",
+      "https://www.protenova.com/pages/22/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "life-science-tools"
+  },
+  {
+    "id": "b-b66e46d1",
+    "name": "糖組成・シアル酸の高感度受託分析",
+    "company": "プロテノバ株式会社",
+    "category": "simple-inspection",
+    "description": "タンパク質の微量精製・分析技術を応用し、糖鎖の組成やシアル酸を高感度で測る受託分析サービス。新規受付を一時停止していたが、2026年9月に再開した。",
+    "hp": "https://www.protenova.com/pages/28/",
+    "startedYear": 2010,
+    "status": "提供中",
+    "companyId": "3480001005773",
+    "startedAt": "2010",
+    "startBasis": "公式サイト事業内容「2010年から糖組成高感度解析サービスとシアル酸分析サービスを開始」",
+    "startSource": "https://www.protenova.com/pages/67/",
+    "milestones": [
+      {
+        "date": "2026-09-01",
+        "text": "停止していた受託サービスの新規受付を再開",
+        "source": "https://www.protenova.com/pages/75?detail=1&b_id=408&r_id=150"
+      }
+    ],
+    "sources": [
+      "https://www.protenova.com/pages/28/",
+      "https://www.protenova.com/pages/67/",
+      "https://www.protenova.com/pages/75?detail=1&b_id=408&r_id=150"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "contract-lab-omics"
+  },
+  {
+    "id": "b-958eddd5",
+    "name": "福祉用具貸与・販売事業所「ヨウグキング」",
+    "company": "株式会社Action ONE",
+    "category": "nursing",
+    "description": "尼崎市の事業所から、介護保険の要介護・要支援の利用者の心身の状況や住まいに合わせて福祉用具を選び、取り付け・調整して貸し出す。特定福祉用具の販売も行い、尼崎市・川西市・猪名川町を提供地域とする。",
+    "hp": "",
+    "startedYear": 2013,
+    "status": "提供中",
+    "companyId": "7140001088832",
+    "startedAt": "2013-02-01",
+    "startBasis": "介護サービス情報公表システムの事業所概要「事業開始年月日 2013/02/01」",
+    "startSource": "https://www.kaigokensaku.mhlw.go.jp/28/index.php?action_kouhyou_detail_022_kani=true&JigyosyoCd=2873009001-00&ServiceCd=170",
+    "milestones": [],
+    "sources": [
+      "https://www.kaigokensaku.mhlw.go.jp/28/index.php?action_kouhyou_detail_022_kani=true&JigyosyoCd=2873009001-00&ServiceCd=170",
+      "https://www.kaigokensaku.mhlw.go.jp/28/index.php?action_kouhyou_detail_024_kihon=true&JigyosyoCd=2873009001-00&ServiceCd=170"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "welfare-equipment"
+  },
+  {
+    "id": "b-f97321a6",
+    "name": "心電図診断支援AI「KORBATO SCAN」",
+    "company": "株式会社コルバトヘルス",
+    "category": "diagnostic-support",
+    "description": "医療機関がいつも使う心電計の心電図データをPC上のAIが自動解析し、LVEF低下や発作性心房細動など見つけにくい心疾患のリスクを検知・通知して、医師の心電図読影を支援する。",
+    "hp": "https://ai.korbato-health.com/service/korbatoscan",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "6010101015519",
+    "knownSince": "2024-06-03",
+    "knownSinceSource": "https://ai.korbato-health.com/news/details/07",
+    "milestones": [
+      {
+        "date": "2024-06-03",
+        "text": "シードラウンドで総額4,500万円以上を調達し、KORBATO SCANの国内導入とアジア展開を掲げた",
+        "source": "https://ai.korbato-health.com/news/details/07"
+      }
+    ],
+    "sources": [
+      "https://ai.korbato-health.com/service/korbatoscan",
+      "https://ai.korbato-health.com/news/details/07"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "ecg-heart-sound-ai"
+  },
+  {
+    "id": "b-b94d5879",
+    "name": "心電図AI検査「心臓年齢AI」",
+    "company": "株式会社コルバトヘルス",
+    "category": "diagnostic-support",
+    "description": "健康診断や人間ドックで取った心電図をAIで解析し、心臓の臓器年齢、心房・房室結節・ポンプの機能評価、血糖・脂質・血圧などの生活習慣リスクを受診者向けにレポートする。導入した医療機関で受けられる。",
+    "hp": "https://ai.korbato-health.com/service/heartagecheck",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "6010101015519",
+    "knownSince": "2026-01-14",
+    "knownSinceSource": "https://ai.korbato-health.com/news/details/shindenzu",
+    "milestones": [],
+    "sources": [
+      "https://ai.korbato-health.com/service/heartagecheck",
+      "https://ai.korbato-health.com/news/details/shindenzu"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "ecg-heart-sound-ai"
+  },
+  {
+    "id": "b-eff42043",
+    "name": "心エコーAI「Cardio-Amyloid Precision」（心アミロイドーシス診断支援）",
+    "company": "株式会社コルバトヘルス",
+    "category": "medical-image",
+    "description": "米InVision Medtech社のAIソフトの日本独占販売権を取得し、心エコー動画から心アミロイドーシスを検知して医師の診断を助けるソフトの国内薬事承認と医療現場への導入を進めている。",
+    "hp": "https://ai.korbato-health.com/service",
+    "startedYear": null,
+    "status": "準備中",
+    "companyId": "6010101015519",
+    "stage": "開発中",
+    "milestones": [
+      {
+        "date": "2025-05-21",
+        "text": "米InVision Medtech社から心アミロイドーシス診断AIソフトの日本独占販売権を取得",
+        "source": "https://ai.korbato-health.com/news/details/uGvxo2w1"
+      },
+      {
+        "date": "2025-10",
+        "text": "AMED「デジタルヘルスケア開発・導入加速化事業」に採択され、読影医4名・110例のクロスオーバー試験でAI支援の有用性を検証",
+        "source": "https://www.amed.go.jp/content/000161154.pdf"
+      }
+    ],
+    "sources": [
+      "https://ai.korbato-health.com/service",
+      "https://ai.korbato-health.com/news/details/uGvxo2w1",
+      "https://www.amed.go.jp/content/000161154.pdf"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "imaging-diagnosis-ai"
+  },
+  {
+    "id": "b-6227412a",
+    "name": "医療用AI歩行分析アプリ「LocoStep（ロコステップ）」",
+    "company": "株式会社ExaMD",
+    "category": "medical-device",
+    "description": "医療機関やリハビリ施設向けのAI歩行分析アプリ。iPhone・iPadで患者の約5mの歩行動画を撮ると、AIが骨格点を抽出して歩行機能を数値化し、患者向けレポートを出す。一般医療機器として届出され、検査は保険算定の対象になる。",
+    "hp": "https://examd.com/locomo/",
+    "startedYear": 2025,
+    "status": "提供中",
+    "companyId": "8010401180201",
+    "startedAt": "2025-07-01",
+    "startBasis": "エクサウィザーズのニュース（2025-07-01）でExaMDが2025年7月1日に発売開始と発表",
+    "startSource": "https://exawizards.com/archives/30470/",
+    "milestones": [
+      {
+        "date": "2025-07",
+        "text": "EPSグループのEPファーマラインとSaMD販売の業務提携を結び、第一弾としてLocoStepの販売に新しい販売・債権管理の仕組みを導入した",
+        "source": "https://exawizards.com/archives/30563/"
+      },
+      {
+        "date": "2026-10",
+        "text": "結果画面に「膝の内外反」の指標を加えるアップデート（v4.0）を公開",
+        "source": "https://examd.com/release/20261014/"
+      }
+    ],
+    "sources": [
+      "https://examd.com/locomo/",
+      "https://exawizards.com/archives/30470/",
+      "https://exawizards.com/archives/30563/",
+      "https://examd.com/release/20261014/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "rehab-robotics-prosthetics"
+  },
+  {
+    "id": "b-a744c84f",
+    "name": "SaMD事業化支援",
+    "company": "株式会社ExaMD",
+    "category": "medical-device",
+    "description": "プログラム医療機器（SaMD）の開発から製造販売までを一気通貫で支援するサービス。ソフトウェア開発・臨床開発・薬事・品質管理・流通・製造販売の工程を標準化し、速さとコストを両立させて事業化を進める。",
+    "hp": "https://examd.com/",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "8010401180201",
+    "milestones": [],
+    "sources": [
+      "https://examd.com/",
+      "https://exawizards.com/archives/30563/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "medtech-development-support"
+  },
+  {
+    "id": "b-2c526dee",
+    "name": "医師向け情報サイト・アプリ「Medixpost」",
+    "company": "株式会社Medixpost",
+    "category": "doctor-network",
+    "description": "脳神経内科医を中心とする医師限定・無料の情報サイトとアプリ。エキスパートの医師が実名で薬剤の使い分けや最新論文の解説を投稿し、臨床スコアの計算ツールや3D脳ビューアも備える。",
+    "hp": "https://www.medixpost.jp/",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "3130001072626",
+    "knownSince": "2023-08",
+    "knownSinceSource": "https://www.medixpost.jp/",
+    "milestones": [
+      {
+        "date": "2024-05",
+        "text": "Medixpostの人気記事を再編集した書籍『脳神経内科クリニカルアップデート』を日本医事新報社から刊行",
+        "source": "https://www.jmedj.co.jp/products/66542106e2a988043a1445e5"
+      }
+    ],
+    "sources": [
+      "https://www.medixpost.jp/",
+      "https://company.medixpost.jp/lp/01",
+      "https://company.medixpost.jp/",
+      "https://apps.apple.com/jp/app/medixpost/id6744724384",
+      "https://www.jmedj.co.jp/products/66542106e2a988043a1445e5"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "doctor-community-portal"
+  },
+  {
+    "id": "b-9a924f04",
+    "name": "製薬企業向け医師マーケティング支援（Medixpost）",
+    "company": "株式会社Medixpost",
+    "category": "pharma-marketing-support",
+    "description": "製薬企業・医療関連企業向けに、Medixpostの医師基盤を使った疾患啓発・適正使用情報のコンテンツ制作、オンラインセミナーの企画運営、医師アンケート調査を提供する。",
+    "hp": "https://company.medixpost.jp/",
+    "startedYear": null,
+    "status": "提供中",
+    "companyId": "3130001072626",
+    "milestones": [],
+    "sources": [
+      "https://company.medixpost.jp/",
+      "https://seminar.medixpost.jp/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "pharma-digital-promotion"
+  },
+  {
+    "id": "b-29132c63",
+    "name": "メンタルウェルビーイング腸内細菌カクテル「ECB」",
+    "company": "株式会社NERON",
+    "category": "direct-to-consumer",
+    "description": "腸と脳の相関に着目し、セロトニン分泌を促す腸内細菌を組み合わせて不安やストレスの改善をめざす腸内細菌カクテル。理化学研究所と作用機序を共同研究し、2025年にβテスト品が完成、2027年の上市を予定する。",
+    "hp": "https://neron.jp/products/",
+    "startedYear": null,
+    "status": "準備中",
+    "companyId": "9011001150329",
+    "stage": "開発中",
+    "milestones": [
+      {
+        "date": "2025-08",
+        "text": "理化学研究所生命医科学研究センターと腸内細菌-腸-脳相関によるメンタルヘルス改善の共同研究契約を締結",
+        "source": "https://prtimes.jp/main/html/rd/p/000000003.000141261.html"
+      },
+      {
+        "date": "2025-08",
+        "text": "開発中の「Mental Well-being腸内細菌カクテル」のβテスト品が完成",
+        "source": "https://neron.jp/news/"
+      }
+    ],
+    "sources": [
+      "https://neron.jp/products/",
+      "https://prtimes.jp/main/html/rd/p/000000003.000141261.html",
+      "https://neron.jp/news/"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "d2c-nutrition-food-brand"
+  },
+  {
+    "id": "b-719e222a",
+    "name": "悩み相談掲示板「ココオル」",
+    "company": "株式会社ここおる",
+    "category": "mental-health",
+    "description": "悩みを抱える人が匿名で相談を投稿し、ほかの利用者や専門家から共感や助言を受けられる無料の悩み相談掲示板。つぶやき・ルーム・個別相談のセッションノートなどの機能もある。",
+    "hp": "https://cocooru.com/",
+    "startedYear": 2014,
+    "status": "提供中",
+    "companyId": "1010701029716",
+    "startedAt": "2014",
+    "startBasis": "会社沿革に、2014年に無料相談掲示板ココオルをリリースしたと書かれている",
+    "startSource": "https://www.cocooru.co.jp/about-4",
+    "milestones": [
+      {
+        "date": "2016-03-01",
+        "text": "臨床心理士による無料の面談相談を、10名限定で初めて実施すると発表",
+        "source": "https://www.value-press.com/pressrelease/158051"
+      },
+      {
+        "date": "2021-06",
+        "text": "個別相談の機能「セッションノート」を公開",
+        "source": "https://www.cocooru.co.jp/about-4"
+      },
+      {
+        "date": "2022-12",
+        "text": "「ココオルキャリア」のトライアル版を公開",
+        "source": "https://www.cocooru.co.jp/about-4"
+      }
+    ],
+    "sources": [
+      "https://cocooru.com/",
+      "https://www.cocooru.co.jp/about",
+      "https://www.cocooru.co.jp/about-4",
+      "https://www.value-press.com/pressrelease/158051"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "mental-online-counseling"
+  },
+  {
+    "id": "b-762f0bb0",
+    "name": "「ココオルうつ病診断チェック」",
+    "company": "株式会社ここおる",
+    "category": "mental-health",
+    "description": "米国精神医学会のDSM-IVにある大うつ病の基準を参考にした全21問のセルフチェックで、うつ傾向の度合いを無料で調べられるWebサイト。結果は受診やカウンセリングの参考にでき、掲示板での相談にもつながる。",
+    "hp": "http://utsucheck.cocooru.com/",
+    "startedYear": 2012,
+    "status": "提供中",
+    "companyId": "1010701029716",
+    "startedAt": "2012-06",
+    "startBasis": "会社サイトに「2012年6月のリリース以来、累計200万人以上が利用」と書かれている（法人設立の2014年より前に始まった）",
+    "startSource": "https://www.cocooru.co.jp/about",
+    "milestones": [],
+    "sources": [
+      "http://utsucheck.cocooru.com/",
+      "https://www.cocooru.co.jp/about",
+      "https://www.cocooru.co.jp/about-4"
+    ],
+    "updatedAt": "2026-12",
+    "themes": [],
+    "type": "mental-ai-selfcare-app"
   }
 ]
