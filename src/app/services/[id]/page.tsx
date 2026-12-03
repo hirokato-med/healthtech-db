@@ -29,6 +29,9 @@ const TODAY = new Date().toISOString().slice(0, 10);
 /** 「2027-01-13」→「2027年1月13日」（予定日・発表日は日まで出す。「（予定）」は付けない） */
 const ymd = (d: string) => d.replace(/^(\d{4})-(\d{2})(?:-(\d{2}))?.*$/, (_, y, m, dd) => `${y}年${Number(m)}月${dd ? `${Number(dd)}日` : ''}`);
 /** 括弧の中身にすでに括弧があるときは、外側を「：」にして二重の括弧を避ける */
+/** 開始時期の根拠の説明は、作業のメモ（「変更なし」「既存値」など）でなければ出す */
+const showBasis = (b?: string) => !!b && b.length <= 90 && !/変更なし|既存値|未確認|確認でき|今回|DB|要確認|当方/.test(b);
+const srcHost = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const paren = (x: string) => (/[（(]/.test(x) ? `：${x}` : `（${x}）`);
 /** 略語だけのカテゴリ名に、日本語の説明を添える（カテゴリの印で使う） */
 const ABBR: Record<string, string> = { DMP: '疾病管理プログラム', PHR: '個人の健康記録', RWD: '実際の診療から集めたデータ', D2C: '消費者への直接販売', CRO: '医薬品開発の受託機関' };
@@ -162,7 +165,7 @@ export default async function ServicePage({ params }: { params: Promise<{ id: st
               <h3>経過</h3>
               <ul className="co-history">
                 {/* 開始・節目を年月の順に並べる（開始より前の承認などが先に来る） */}
-                {history.map((m) => <li key={m.date + m.text}><span>{'start' in m && !s.startedAt ? `${s.startedYear}年` : ym(m.date)}</span>{J(m.text)}</li>)}
+                {history.map((m) => <li key={m.date + m.text}><span>{'start' in m && !s.startedAt ? `${s.startedYear}年` : ym(m.date)}</span><div>{J(m.text)}{'source' in m && m.source ? <a href={m.source} target="_blank" rel="noreferrer" className="h-src" title={srcHost(m.source)}>出典</a> : 'start' in m && s.startSource ? <a href={s.startSource} target="_blank" rel="noreferrer" className="h-src" title={srcHost(s.startSource)}>出典</a> : null}</div></li>)}
                 {plannedRow && s.plannedEnd && <li className="planned"><span>{ymd(s.plannedEnd.date)}</span>{s.plannedEnd.kind}予定{s.plannedEnd.announcedAt ? `（${ymd(s.plannedEnd.announcedAt)}発表）` : ''}</li>}
                 {s.suspension?.temporary && <li><span>{ymd(s.suspension.since)}</span>一時停止（{s.suspension.cause}）</li>}
                 {showEndRow && s.endedAt && <li><span>{ym(s.endedAt)}</span>{J(`${s.after ? `${s.after.event}${s.after.note ? paren(s.after.note) : ''}` : s.status === '譲渡' ? '事業を譲渡' : s.status === '統合' ? '合併・統合' : s.status === '休止' ? '休止' : '提供を終了'}${s.successor ? paren(s.successor) : ''}`)}</li>}
@@ -191,7 +194,8 @@ export default async function ServicePage({ params }: { params: Promise<{ id: st
             <dl className="kv">
               <dt>提供企業</dt><dd>{company ? <Link href={`/companies/${company.id}/`}>{company.name}</Link> : s.company}</dd>
               {s.hp && (<><dt>Webサイト</dt><dd>{hpArc ? <>{hpArc.orig}<span className="small muted">（リンク先は Web アーカイブの<a href={s.hp} target="_blank" rel="noreferrer">{hpArc.y}年{hpArc.m}月の保存版</a>）</span></> : <a href={s.hp} target="_blank" rel="noreferrer">{s.hp.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a>}</dd></>)}
-              {s.kind !== 'group' && (s.startedAt || s.startedYear) && (<><dt>開始</dt><dd>{ym(s.startedAt) || `${s.startedYear}年`}</dd></>)}
+              {s.kind !== 'group' && (s.startedAt || s.startedYear) && (<><dt>開始</dt><dd>{ym(s.startedAt) || `${s.startedYear}年`}{showBasis(s.startBasis) ? <span className="small muted start-basis">{J(s.startBasis!)}</span> : null}</dd></>)}
+              {s.kind !== 'group' && !s.startedAt && !s.startedYear && s.knownSince && (<><dt>開始</dt><dd>時期は不明<span className="small muted start-basis">{ym(s.knownSince)}には提供を確認{s.knownSinceSource ? <>（<a href={s.knownSinceSource} target="_blank" rel="noreferrer">資料</a>）</> : null}</span></dd></>)}
               <dt>状態</dt><dd><span className={`badge st-${statusClass(s)}`}>{statusLabel(s)}</span>{s.endedAt ? <span className="small muted">（{ym(s.endedAt)}）</span> : null}{s.plannedEnd && !s.plannedEnd.confirmedAt ? <span className="small muted">（{ymd(s.plannedEnd.date)}に{s.plannedEnd.kind}予定）</span> : null}</dd>
             </dl>
           </section>

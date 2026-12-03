@@ -199,6 +199,8 @@ export type Service = {
   formerName?: string;
   /** startedAt が何の日付か（正式提供開始・β版・発表・前身・前の運営会社で開始） */
   startBasis?: string;
+  /** startedAt の根拠にした資料の URL */
+  startSource?: string;
   /** 開始時期が分からないとき、提供を確認できた最も古い時点（YYYY-MM）と出典 */
   knownSince?: string;
   knownSinceSource?: string;

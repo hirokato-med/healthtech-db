@@ -1300,3 +1300,6 @@ ul.fh-ev .t small { color: var(--muted); margin-left: 4px; }
 .clamp { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
 .clamp-btn { margin-top: 4px; padding: 0; border: 0; background: none; color: var(--navy); font-size: 12px; font-weight: 600; cursor: pointer; }
 .clamp-btn:hover { text-decoration: underline; }
+
+/* 事業の情報：開始時期の根拠（小さく改行して添える） */
+.kv dd .start-basis { display: block; margin-top: 2px; line-height: 1.5; }
