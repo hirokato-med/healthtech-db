@@ -63,7 +63,7 @@ add(must, '止まった理由の記載（endReasonInfo.stated）が決まった�
 add(want, '開始日・終了日の書式が YYYY／YYYY-MM／YYYY-MM-DD でない', services.filter((s) => [s.startedAt, s.endedAt, s.knownSince].some((d) => d && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(d))));
 add(must, '一時停止なのに status が「休止」でない', services.filter((s) => s.suspension?.temporary && !s.suspension.resumedAt && s.status !== '休止'));
 // 画面に出る会社の説明（資金調達は画面に出る回ごとの注記と累計の注記だけ。会社ごとの note は出ない）・提携と資金調達の注記に、作業の言葉（ファイル名・内部の一覧・リストの出どころ）を残さない
-const INTERNAL = /要確認|\.json|一覧メモ|頃の一覧|一覧では創薬|投資家ページに出|DBでは|DBの[a-z]|DB の記録|STARTUP DB|INITIALでは|リストでは|リストの(?:URL|出典|日付|約|\d)|名前解決|当方確認|スタートアップDB/;
+const INTERNAL = /要確認|\.json|一覧メモ|頃の一覧|一覧では創薬|投資家ページに出|DBでは|DBの[a-z]|DB の記録|STARTUP DB|INITIALでは|リストでは|リストの(?:URL|出典|日付|約|\d)|名前解決|当方確認|スタートアップDB|DB掲載|DB上の|DBに(?:ある|記載|登録)|以前DB|企業DB/;
 add(must, '会社の説明・沿革に作業の言葉が残っている', companies.filter((c) => INTERNAL.test(`${c.description ?? ''} ${c.overview ?? ''} ${JSON.stringify(c.history ?? '')} ${c.ended?.note ?? ''} ${JSON.stringify(c.profile ?? '')}`)), (c) => `${c.id} ${c.name}`);
 add(must, '事業の説明・経緯に作業の言葉が残っている', services.filter((s) => INTERNAL.test(`${s.description} ${s.endReasonNote ?? ''} ${s.endReasonCaveat ?? ''} ${s.stageNote ?? ''} ${JSON.stringify(s.milestones ?? '')} ${JSON.stringify(s.after ?? '')}`)));
 add(must, '提携の注記に作業の言葉が残っている', read('partnerships.json').filter((p) => INTERNAL.test(p.note ?? '')), (p) => `${p.from} × ${p.to}：${p.note.slice(0, 40)}`);

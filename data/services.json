@@ -2050,7 +2050,7 @@
     "startedYear": 2022,
     "status": "譲渡",
     "endedAt": "2024-07",
-    "successor": "ファストドクター株式会社（企業DB id: 9010901038716）",
+    "successor": "ファストドクター株式会社",
     "milestones": [
       {
         "date": "2024-06",
@@ -2097,7 +2097,7 @@
     "startedYear": 2010,
     "status": "譲渡",
     "endedAt": "2024-02",
-    "successor": "株式会社メドレー（企業DB id: 4010401082351）",
+    "successor": "株式会社メドレー",
     "milestones": [
       {
         "date": "2021-04",
@@ -14811,6 +14811,14 @@
       "maintenance": "継続",
       "date": "2025-05",
       "maintenanceEndAnnounced": "2028-03"
+    },
+    "endReasonInfo": {
+      "sources": [
+        "報道"
+      ],
+      "stated": "明示あり",
+      "interpretation": "なし",
+      "statedNote": "国の医療DX施策（電子処方箋、電子カルテ情報共有サービス等）への対応に多大な投資が必要になること（報道による）"
     }
   },
   {
@@ -17844,9 +17852,8 @@
     "category": "health-consulting",
     "description": "チャットで医師に日々の健康の悩みを相談できるサービスとして始まり、のちにビデオ通話の診察と処方を行うオンライン診療を加えた。現在は特化型外来、健診後の医師相談、疾患コミュニティ、製薬企業向け支援も手がける。",
     "hp": "",
-    "startedYear": 2014,
+    "startedYear": null,
     "status": "提供中",
-    "startedAt": "2014",
     "milestones": [
       {
         "date": "2014-09",
@@ -17890,8 +17897,7 @@
     "themes": [
       "doctor-qa"
     ],
-    "type": "doctor-chat-consultation",
-    "startBasis": "変更なし（既存値：会社設立と同時にチャット医療相談を開始〈企業DBによる〉）"
+    "type": "doctor-chat-consultation"
   },
   {
     "id": "b-747adedd",
