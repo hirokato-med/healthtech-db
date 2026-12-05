@@ -1,5 +1,33 @@
 [
   {
+    "id": "000000216.000033900",
+    "title": "『大学パワーランキング』が「救急救命士国家試験の合格者が多い大学ランキング」を発表 大学18校の第49回の結果を集計した2026年調査レポート",
+    "url": "https://prtimes.jp/main/html/rd/p/000000216.000033900.html",
+    "company": "ポップコーン株式会社",
+    "companyId": null,
+    "publishedAt": "2026-12-05T21:00:02.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "out",
+    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
+    "tierBy": "rule"
+  },
+  {
+    "id": "000000025.000148352",
+    "title": "企業動画が最後まで見られない原因と対策｜ スキップされない「コンテンツ」のつくり方",
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000148352.html",
+    "company": "Cheese Group",
+    "companyId": null,
+    "publishedAt": "2026-12-05T18:56:56.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "out",
+    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
+    "tierBy": "rule"
+  },
+  {
     "id": "000000001.000192723",
     "title": "介護・看護人材の求職者送客サービス「レディー介護」「レディー看護」NEXT INNOVATIONがキャリアデザインより事業を買収し提供開始",
     "url": "https://prtimes.jp/main/html/rd/p/000000001.000192723.html",
@@ -7,12 +35,12 @@
     "companyId": null,
     "publishedAt": "2026-12-05T16:09:11.000Z",
     "category": "nursing",
+    "categoryBy": "title",
     "source": "prtimes",
-    "enriched": true,
     "tier": "top",
     "reason": "タイトルから、承認・保険適用・事業の開始や終了・資本の動きなど事業上の変化が読み取れる（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "title"
+    "enriched": true
   },
   {
     "id": "000000102.000156929",
@@ -23,10 +51,10 @@
     "publishedAt": "2026-12-05T14:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000001799.000006302",
@@ -37,10 +65,10 @@
     "publishedAt": "2026-12-05T14:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000024.000190308",
@@ -51,10 +79,10 @@
     "publishedAt": "2026-12-05T13:10:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000382.000118106",
@@ -65,10 +93,10 @@
     "publishedAt": "2026-12-05T12:30:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000073.000083342",
@@ -79,10 +107,10 @@
     "publishedAt": "2026-12-05T12:05:56.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000295.000015597",
@@ -92,12 +120,12 @@
     "companyId": null,
     "publishedAt": "2026-12-05T10:00:01.000Z",
     "category": "nursing",
+    "categoryBy": "title",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "title"
+    "enriched": true
   },
   {
     "id": "000000081.000192361",
@@ -108,10 +136,10 @@
     "publishedAt": "2026-12-05T08:50:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000281.000112624",
@@ -122,10 +150,10 @@
     "publishedAt": "2026-12-05T05:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000280.000112624",
@@ -136,10 +164,10 @@
     "publishedAt": "2026-12-05T05:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000005269.000003670",
@@ -5648,35 +5676,6 @@
     "company": "株式会社ミレニア",
     "companyId": null,
     "publishedAt": "2026-12-01T06:00:02.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "list",
-    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
-  },
-  {
-    "id": "000000019.000070532",
-    "title": "介護付有料老人ホーム「ハートフルケア燕三条」開設のお知らせ",
-    "url": "https://prtimes.jp/main/html/rd/p/000000019.000070532.html",
-    "company": "株式会社 東日本福祉経営サービス",
-    "companyId": null,
-    "publishedAt": "2026-12-01T04:24:36.000Z",
-    "category": "nursing",
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "list",
-    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule",
-    "categoryBy": "title"
-  },
-  {
-    "id": "000000005.000189676",
-    "title": "精神科向け医療AI「MENTRA」、OCR技術を活用し紙の問診票をデジタルデータ化する「問診票読み取り機能」を提供開始",
-    "url": "https://prtimes.jp/main/html/rd/p/000000005.000189676.html",
-    "company": "株式会社MENTRA",
-    "companyId": null,
-    "publishedAt": "2026-11-30T23:58:48.000Z",
     "category": null,
     "source": "prtimes",
     "enriched": true,
