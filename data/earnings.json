@@ -14915,6 +14915,41 @@
   "code": "4599",
   "reports": [
    {
+    "fiscalYear": "2027年7月期",
+    "quarter": "Q1",
+    "label": "2027年7月期 第1四半期",
+    "date": "2026-12-09",
+    "title": "2027年７月期 第１四半期決算短信〔日本基準〕（非連結）",
+    "consolidated": false,
+    "current": {
+     "operatingIncome": -429,
+     "ordinaryIncome": -414,
+     "netIncome": -419
+    },
+    "prior": {
+     "operatingIncome": -541,
+     "ordinaryIncome": -530,
+     "netIncome": -527
+    },
+    "months": 3,
+    "priorMonths": 3,
+    "forecastStatus": "not-disclosed",
+    "exact": {
+     "current": {
+      "operatingIncome": -429.228,
+      "ordinaryIncome": -414.161,
+      "netIncome": -419.713
+     },
+     "prior": {
+      "operatingIncome": -541.963,
+      "ordinaryIncome": -530.523,
+      "netIncome": -527.718
+     }
+    },
+    "pdf": "https://www.release.tdnet.info/inbs/140120261209593798.pdf",
+    "source": "TDnet XBRL"
+   },
+   {
     "fiscalYear": "2026年7月期",
     "quarter": "FY",
     "label": "2026年7月期 通期",
