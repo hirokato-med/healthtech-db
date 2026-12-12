@@ -1,5 +1,33 @@
 [
   {
+    "id": "000000058.000098762",
+    "title": "就労継続支援B型「パパゲーノ Work & Recovery」、都内4拠点の登録利用者数が150名以上に。生成AIを「自助具」とした就労支援の実践とリカバリー支援を実践",
+    "url": "https://prtimes.jp/main/html/rd/p/000000058.000098762.html",
+    "company": "パパゲーノ",
+    "companyId": null,
+    "publishedAt": "2026-12-12T19:00:01.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "out",
+    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
+    "tierBy": "rule"
+  },
+  {
+    "id": "000000195.000059603",
+    "title": "ヒロクリニックが皮膚科・形成外科の医師採用ページを刷新 ― 履歴書不要の見学・オンライン面談を受け付け",
+    "url": "https://prtimes.jp/main/html/rd/p/000000195.000059603.html",
+    "company": "医療法人社団福美会",
+    "companyId": null,
+    "publishedAt": "2026-12-12T15:00:02.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "list",
+    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
+    "tierBy": "rule"
+  },
+  {
     "id": "000000154.000185093",
     "title": "ゴムマリ、営業企画の担当者向けのホワイトペーパー『公開データの早見表』を公開",
     "url": "https://prtimes.jp/main/html/rd/p/000000154.000185093.html",
@@ -8,10 +36,10 @@
     "publishedAt": "2026-12-12T12:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000441.000134689",
@@ -22,10 +50,10 @@
     "publishedAt": "2026-12-12T11:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000009.000181157",
@@ -36,10 +64,10 @@
     "publishedAt": "2026-12-12T01:51:41.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000082.000116406",
@@ -5643,34 +5671,6 @@
     "source": "prtimes",
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule",
-    "enriched": true
-  },
-  {
-    "id": "000000031.000057491",
-    "title": "【514名調査】仕事中の「ヒヤリ」経験割合は約6.2倍身体的な負担を感じる動作が5つ以上の人と、ない人を比較",
-    "url": "https://prtimes.jp/main/html/rd/p/000000031.000057491.html",
-    "company": "株式会社イースリー",
-    "companyId": null,
-    "publishedAt": "2026-12-08T14:00:01.000Z",
-    "category": null,
-    "source": "prtimes",
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule",
-    "enriched": true
-  },
-  {
-    "id": "000000303.000028153",
-    "title": "Plug and Play Japan、iPS細胞を用いた重症肝不全の治療法を開発するSenno Therapeuticsに出資",
-    "url": "https://prtimes.jp/main/html/rd/p/000000303.000028153.html",
-    "company": "Plug and Play Japan株式会社",
-    "companyId": null,
-    "publishedAt": "2026-12-08T14:00:01.000Z",
-    "category": null,
-    "source": "prtimes",
-    "tier": "top",
-    "reason": "タイトルから、承認・保険適用・事業の開始や終了・資本の動きなど事業上の変化が読み取れる（自動判定）",
     "tierBy": "rule",
     "enriched": true
   }
