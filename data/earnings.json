@@ -1193,6 +1193,26 @@
     },
     "changesSource": "決算短信PDF"
    }
+  ],
+  "revisions": [
+   {
+    "date": "2026-12-14",
+    "title": "業績予想の修正に関するお知らせ",
+    "consolidated": true,
+    "previous": {
+     "revenue": 33035,
+     "operatingIncome": 2864,
+     "ordinaryIncome": 2648,
+     "netIncome": 1658
+    },
+    "revised": {
+     "revenue": 33300,
+     "operatingIncome": 3500,
+     "ordinaryIncome": 3500,
+     "netIncome": 2400
+    },
+    "pdf": "https://www.release.tdnet.info/inbs/140120261214595926.pdf"
+   }
   ]
  },
  "5010401099989": {
@@ -4680,6 +4700,39 @@
  "7010401079733": {
   "code": "4014",
   "reports": [
+   {
+    "fiscalYear": "2027年7月期",
+    "quarter": "Q1",
+    "label": "2027年7月期 第1四半期",
+    "date": "2026-12-14",
+    "title": "2027年７月期 第１四半期決算短信〔日本基準〕(連結)",
+    "consolidated": true,
+    "current": {
+     "revenue": 362,
+     "operatingIncome": 47,
+     "ordinaryIncome": 45,
+     "netIncome": 37
+    },
+    "forecast": {
+     "revenue": 1500,
+     "operatingIncome": 350,
+     "ordinaryIncome": 307,
+     "netIncome": 277
+    },
+    "months": 3,
+    "priorMonths": 3,
+    "exact": {
+     "current": {
+      "revenue": 362.698,
+      "operatingIncome": 47.612,
+      "ordinaryIncome": 45.488,
+      "netIncome": 37.568
+     },
+     "prior": {}
+    },
+    "pdf": "https://www.release.tdnet.info/inbs/140120261214595936.pdf",
+    "source": "TDnet XBRL"
+   },
    {
     "fiscalYear": "2026年7月期",
     "quarter": "FY",
