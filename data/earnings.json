@@ -4502,6 +4502,53 @@
   "reports": [
    {
     "fiscalYear": "2026年10月期",
+    "quarter": "FY",
+    "label": "2026年10月期 通期",
+    "date": "2026-12-15",
+    "title": "2026年10月期決算短信〔日本基準〕(非連結)",
+    "consolidated": false,
+    "current": {
+     "revenue": 3015,
+     "operatingIncome": -493,
+     "ordinaryIncome": -503,
+     "netIncome": -1130
+    },
+    "prior": {
+     "revenue": 3631,
+     "operatingIncome": 164,
+     "ordinaryIncome": 138,
+     "netIncome": 169
+    },
+    "nextForecast": {
+     "revenue": 3155,
+     "operatingIncome": 15,
+     "ordinaryIncome": 0,
+     "netIncome": 0
+    },
+    "months": 12,
+    "priorMonths": 12,
+    "changes": {
+     "revenue": -17
+    },
+    "exact": {
+     "current": {
+      "revenue": 3015.188,
+      "operatingIncome": -493.368,
+      "ordinaryIncome": -503.398,
+      "netIncome": -1130.977
+     },
+     "prior": {
+      "revenue": 3631.916,
+      "operatingIncome": 164.981,
+      "ordinaryIncome": 138.632,
+      "netIncome": 169.892
+     }
+    },
+    "pdf": "https://www.release.tdnet.info/inbs/140120261215596762.pdf",
+    "source": "TDnet XBRL"
+   },
+   {
+    "fiscalYear": "2026年10月期",
     "quarter": "Q3",
     "label": "2026年10月期 第3四半期",
     "date": "2026-09-14",
@@ -14679,6 +14726,56 @@
  "9120001146301": {
   "code": "9237",
   "reports": [
+   {
+    "fiscalYear": "2026年10月期",
+    "quarter": "FY",
+    "label": "2026年10月期 通期",
+    "date": "2026-12-15",
+    "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+    "consolidated": true,
+    "current": {
+     "revenue": 2561,
+     "operatingIncome": 178,
+     "ordinaryIncome": 173,
+     "netIncome": 79
+    },
+    "prior": {
+     "revenue": 1872,
+     "operatingIncome": 114,
+     "ordinaryIncome": 117,
+     "netIncome": 89
+    },
+    "nextForecast": {
+     "revenue": 3767,
+     "operatingIncome": 502,
+     "ordinaryIncome": 484,
+     "netIncome": 248
+    },
+    "months": 12,
+    "priorMonths": 12,
+    "changes": {
+     "revenue": 36.7,
+     "operatingIncome": 55.9,
+     "ordinaryIncome": 48,
+     "netIncome": -11.1
+    },
+    "exact": {
+     "current": {
+      "revenue": 2561.053,
+      "operatingIncome": 178.68,
+      "ordinaryIncome": 173.222,
+      "netIncome": 79.684
+     },
+     "prior": {
+      "revenue": 1872.987,
+      "operatingIncome": 114.647,
+      "ordinaryIncome": 117.054,
+      "netIncome": 89.67
+     }
+    },
+    "pdf": "https://www.release.tdnet.info/inbs/140120261215597135.pdf",
+    "source": "TDnet XBRL"
+   },
    {
     "fiscalYear": "2026年10月期",
     "quarter": "Q3",
