@@ -45603,7 +45603,49 @@
       "kind": "header",
       "source": "https://www.pharmacloud.co.jp/wp-content/themes/PharmaCloud-Theme-new/2025/assets/images/logo.svg",
       "checkedAt": "2026-11"
-    }
+    },
+    "history": [
+      {
+        "date": "2014-09",
+        "text": "処方せん送信サービス「空飛ぶ処方せん」を提供開始",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2016-12-20",
+        "text": "株式会社GYH（現ファーマクラウド）として設立",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2017-03",
+        "text": "医薬品不動在庫シェアリング「メドシェア」を提供開始",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2017-05",
+        "text": "商号を株式会社ファーマクラウドに変更",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2019-12",
+        "text": "AI発注在庫管理システム「メドオーダー」の運用を開始",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2022-09",
+        "text": "アステムと医薬品流通可視化「Stock Mill」を共同開発",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2023-04",
+        "text": "薬局間の在庫状況検索「メドサーチ」を提供開始",
+        "source": "https://www.pharmacloud.co.jp/company"
+      },
+      {
+        "date": "2025-01",
+        "text": "バイタルネットと在庫可視化アプリ「Arukana Mill」を共同開発",
+        "source": "https://www.pharmacloud.co.jp/company"
+      }
+    ]
   },
   {
     "id": "2260001033343",
@@ -46122,10 +46164,13 @@
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000009.000124652.html",
       "https://cubec.jp/",
-      "https://open.talentio.com/r/1/c/cubec-jp/pages/121673"
+      "https://open.talentio.com/r/1/c/cubec-jp/pages/121673",
+      "https://prtimes.jp/main/html/rd/p/000000003.000124652.html",
+      "https://prtimes.jp/main/html/rd/p/000000004.000124652.html",
+      "https://prtimes.jp/main/html/rd/p/000000001.000124652.html"
     ],
-    "updatedAt": "2026-10",
-    "overview": "製薬企業で営業・マーケティングに携わった奥井伸輔が2023年2月に創業した医療特化の生成AIスタートアップで、2024年8月に国立循環器病研究センター発ベンチャー第4号に認定された。専門医がレビュー・構造化した独自データ「Cubec医学ノート」やPubMed、添付文書を基に、医師の臨床疑問へ国内ガイドラインに沿って答える無料の臨床ナレッジAI「Cubec」を提供する。2025年5月のWeb版公開以来、登録医師は2,500名を超え、2026年10月にスマホアプリを公開。",
+    "updatedAt": "2026-12",
+    "overview": "2023年2月に兵庫県神戸市で設立された医療特化の生成AIスタートアップで、現在の本社は大阪府吹田市の国立循環器病研究センター内。2024年8月に国循発ベンチャー第4号に認定された。専門医がレビュー・構造化した独自データ「Cubec医学ノート」、PubMed、添付文書を基に医師の臨床疑問へ答える無料の臨床ナレッジAI「Cubec」を2025年5月に公開し、2026年10月にスマホアプリも出した（登録医師は2,500名超）。心不全診療を支援するAIプログラム医療機器の開発も国循などと進める。",
     "profile": {
       "businesses": [
         {
@@ -46179,7 +46224,34 @@
       "kind": "header",
       "source": "https://storage.googleapis.com/studio-design-asset-files/projects/YPqrDgnmW5/s-151x48_b581b190-485c-40c3-a752-7813f41bd02e.svg",
       "checkedAt": "2026-11"
-    }
+    },
+    "history": [
+      {
+        "date": "2023-02",
+        "text": "兵庫県神戸市で設立",
+        "source": "https://prtimes.jp/main/html/rd/p/000000001.000124652.html"
+      },
+      {
+        "date": "2023-08",
+        "text": "心不全診療支援AI医療機器の開発へ第三者割当増資を実施（8月9日発表）",
+        "source": "https://prtimes.jp/main/html/rd/p/000000001.000124652.html"
+      },
+      {
+        "date": "2024-08-06",
+        "text": "国立循環器病研究センター発ベンチャー第4号に認定",
+        "source": "https://prtimes.jp/main/html/rd/p/000000003.000124652.html"
+      },
+      {
+        "date": "2025-05-19",
+        "text": "医師向け臨床ナレッジAI「Cubec」の提供を開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000004.000124652.html"
+      },
+      {
+        "date": "2026-10-08",
+        "text": "「Cubec」のiOS/Android向け無料アプリを提供開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000009.000124652.html"
+      }
+    ]
   },
   {
     "id": "4010001224857",
@@ -49765,9 +49837,39 @@
     "overview": "京都大学医学部附属病院のリアルワールドデータ（RWD）事業を担うため、京都大学とNTTが2020年2月に設立した産学連携会社（PRiME-R）。電子カルテ等の臨床情報を高いセキュリティで統合し、医療機関向けの診療サポートデータ「CyberOncology」を提供して、がん領域を中心にレジストリを構築・運用する。製薬企業向けには臨床研究や製造販売後調査（PMS）を支援し、「Cyber PMS」はIQVIAジャパングループのソリューションに採用された。現在はNTTプレシジョンメディシンの子会社。",
     "history": [
       {
+        "date": "2020-02-03",
+        "text": "京都大学とNTTが京都市に設立",
+        "source": "https://group.ntt/jp/newsrelease/2020/02/03/200203a.html"
+      },
+      {
         "date": "2023-08",
         "text": "PRiME-Rが導入医療機関向けRWD可視化ツールを提供開始",
         "source": "https://prime-r.inc/newsrelease/654/"
+      },
+      {
+        "date": "2024-04",
+        "text": "IQVIAがCyberOncologyを使う臨床研究支援を開始",
+        "source": "https://kyodonewsprwire.jp/release/202404038990"
+      },
+      {
+        "date": "2024-07",
+        "text": "NTTプレシジョンメディシンの子会社に（5月10日発表）",
+        "source": "https://group.ntt/jp/newsrelease/2024/05/10/240510c.html"
+      },
+      {
+        "date": "2026-02",
+        "text": "CSS・NTTプレシジョンメディシンとRWD活用で協定（2月12日発表）",
+        "source": "https://kyodonewsprwire.jp/release/202602123995"
+      },
+      {
+        "date": "2026-05",
+        "text": "IQVIAと「Cyber PMS」による製造販売後調査の支援を開始",
+        "source": "https://www.iqvia.com/ja-jp/locations/japan/newsroom/2026/05/iqvia-japan-launches-one-stop-post-marketing-surveillance-solution-with-prime-r-and-cyber-pms"
+      },
+      {
+        "date": "2026-06",
+        "text": "mMEDICI・NTTプレシジョンメディシンと協定（6月25日発表）",
+        "source": "https://kyodonewsprwire.jp/release/202606231316"
       }
     ],
     "profile": {
@@ -50644,15 +50746,50 @@
     "sources": [
       "https://www.smaopi.com/about/",
       "https://www.oricon.co.jp/pressrelease/3018479/",
-      "https://www.smaopi.com/"
+      "https://www.smaopi.com/",
+      "https://www.fixstars.com/ja/company/history",
+      "https://www.fixstars.com/ja/company/group",
+      "https://www.smaopi.com/news/metiseye_approved/",
+      "https://www.smaopi.com/news/launch/",
+      "https://firstopi.jp/"
     ],
-    "updatedAt": "2026-10",
-    "overview": "経済産業省、マッキンゼー、楽天執行役員を経た山並憲司が創業した、乳がん検診へのAI導入に取り組むスタートアップ。慶應義塾大学との研究成果をもとに、乳房超音波（エコー）画像をAIで解析して医師の診断を支援する「スマートオピニオン METIS Eye」を開発し、2024年5月に製造販売承認を取得した。AIと医師のダブルチェックによる乳がん検診を「Smaopi（スマオピ）」として展開し、高濃度乳腺でも見つけやすい超音波検診の普及と受診率向上を目指す。",
+    "updatedAt": "2026-12",
+    "overview": "2019年10月にフィックスターズとプロディジーメディカルの合弁で設立された東京都港区の医療AI企業で、フィックスターズの連結子会社。慶應義塾大学病院との共同研究をもとに、乳房超音波画像をAIで解析して医師の読影を支援する「スマートオピニオン METIS Eye」を開発し、2024年5月に管理医療機器として製造販売承認を取得した。2025年8月から、AIと医師のダブルチェックによる乳がん検診「Smaopi」を慶應義塾大学予防医療センターで始めた。情報サイト「乳がんのファーストオピニオン」も運営する。",
     "history": [
       {
+        "date": "2019-10",
+        "text": "フィックスターズとプロディジーメディカルの合弁で設立",
+        "source": "https://www.fixstars.com/ja/company/history"
+      },
+      {
+        "date": "2020-03-06",
+        "text": "第一種医療機器製造販売業の許可を取得",
+        "source": "https://www.smaopi.com/news/medical_device_license/"
+      },
+      {
+        "date": "2021-03-10",
+        "text": "情報サイト「乳がんのファーストオピニオン」を開設",
+        "source": "https://www.smaopi.com/news/first-opinion-launch/"
+      },
+      {
+        "date": "2023-02",
+        "text": "乳房超音波画像AI診断支援ソフトの承認をPMDAに申請（2月13日発表）",
+        "source": "https://www.smaopi.com/news/metiseye_pmda/"
+      },
+      {
         "date": "2024-05",
-        "text": "Smart Opinionの乳がん超音波画像AI診断支援ソフトが製造販売承認を取得",
+        "text": "Smart Opinionの乳がん超音波画像AI診断支援ソフトが製造販売承認を取得（5月9日発表）",
         "source": "https://www.smaopi.com/news/metiseye_approved/"
+      },
+      {
+        "date": "2025-01",
+        "text": "Mayo ClinicとAIモデルの実証実験を開始",
+        "source": "https://www.smaopi.com/news/mayo_accerelate_phase2/"
+      },
+      {
+        "date": "2025-08-19",
+        "text": "慶應義塾大学予防医療センターでAI乳がん検診「Smaopi」を開始",
+        "source": "https://www.smaopi.com/news/launch/"
       }
     ],
     "profile": {
@@ -52762,15 +52899,53 @@
       "https://prtimes.jp/main/html/rd/p/000000083.000072856.html",
       "https://gracebank.jp/",
       "https://gracebank.jp/company/",
-      "https://gracebank.jp/news/"
+      "https://gracebank.jp/news/",
+      "https://grace-care.jp/",
+      "https://prtimes.jp/main/html/rd/p/000000077.000072856.html",
+      "https://prtimes.jp/main/html/rd/p/000000044.000072856.html"
     ],
     "updatedAt": "2026-12",
-    "overview": "2020年に勝見祐幸が創業。卵子凍結の普及を通じて女性のライフプランの選択肢を広げることを掲げ、卵子凍結保管サービス「Grace Bank」を運営する。全国の提携不妊治療クリニックで採卵・凍結した卵子を長期保管し、AMH検査、費用ローン、無料オンライン相談やセミナーも提供。精子凍結保管にも対象を広げ、企業の福利厚生として卵子凍結費用を補助する法人向け「Grace Care」も展開する。社外取締役に杉山産婦人科の杉山力一医師が名を連ねる。",
+    "overview": "2020年8月に設立された東京都渋谷区の企業で、卵子凍結の普及を通じて女性のライフプランの選択肢を広げることを掲げる。主力は卵子凍結保管サービス「Grace Bank」で、全国の提携不妊治療クリニック（2026年3月に100院を突破）で採卵・凍結した卵子を長期保管し、費用ローンの紹介やセミナーも提供する。企業の福利厚生として卵子凍結や婦人科受診を支える法人向け「Grace Care」、2026年7月に始めた男性向けの精子凍結保管も手がけ、自治体の卵子凍結の啓発やプレコンセプションケアの事業も受託する。",
     "history": [
+      {
+        "date": "2020-08-31",
+        "text": "株式会社グレイスグループを設立",
+        "source": "https://gracebank.jp/company/"
+      },
+      {
+        "date": "2021-10",
+        "text": "クレディセゾンと資本業務提携を締結",
+        "source": "https://gracebank.jp/news/business-alliances-saisoncard/"
+      },
+      {
+        "date": "2022-09",
+        "text": "ジャパネットHDから約2.4億円の資金調達に基本合意",
+        "source": "https://prtimes.jp/main/html/rd/p/000000026.000072856.html"
+      },
+      {
+        "date": "2023-11",
+        "text": "法人向け福利厚生プログラム「Grace Care」の提供を開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000044.000072856.html"
+      },
       {
         "date": "2023-12",
         "text": "グレイスグループとヘルスケアテクノロジーズが業務提携で合意",
         "source": "https://healthcare-tech.co.jp/news/20231205"
+      },
+      {
+        "date": "2025-03",
+        "text": "コールドクター等とハイブリッド診療「婦人科ダイレクト」を共同開発",
+        "source": "https://prtimes.jp/main/html/rd/p/000000062.000072856.html"
+      },
+      {
+        "date": "2026-03",
+        "text": "「Grace Bank」の提携クリニックが全国100院を突破",
+        "source": "https://prtimes.jp/main/html/rd/p/000000077.000072856.html"
+      },
+      {
+        "date": "2026-07",
+        "text": "男性向け「Grace Bank 精子凍結保管」を開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000083.000072856.html"
       }
     ],
     "profile": {
@@ -53481,10 +53656,12 @@
       "https://joconne.com/",
       "https://joconne.com/aboutus/",
       "https://joconne.com/service/healthissue-supportbusiness/",
-      "https://joconne.com/service/medical-equipment/"
+      "https://joconne.com/service/medical-equipment/",
+      "https://prtimes.jp/main/html/rd/p/000000001.000052754.html",
+      "https://www.meti.go.jp/policy/economy/jinzai/diversity/femtech/assets/pdf/project_result_66.pdf"
     ],
     "updatedAt": "2026-12",
-    "overview": "外資系企業で働きながら子宮内膜症を経験し、大学院で女性のヘルスリテラシーを研究した北奈央子が設立。社名は「女性をコネクトする」に由来する。事業は3本柱で、職場の性別特有の健康課題支援では女性従業員・管理職向けに月経や更年期などのセミナーをカスタマイズして提供。Women's Health商品・サービス開発支援ではメーカーのフェムテック製品の企画・効果検証を伴走し、医療機器の市場・薬事調査から承認取得、販路開拓まで請け負う。女性の健康を支える専門家を紹介する「ジョコサポ」も運営する。",
+    "overview": "2019年8月に設立された企業で、女性がヘルスリテラシー高く生きられる社会の実現を掲げ、東京都渋谷区に拠点を置く。職場の性別特有の健康課題支援を柱の一つとし、経済産業省の実証事業では職場へのナプキン無償提供装置の設置を通じて月経や更年期への理解を広げる施策を試した。Women's Health商品・サービス開発支援では、専門家メンバー「ジョコサポ」とともにフェムテック製品の企画や効果検証を伴走し、医療機器の市場・薬事調査から承認取得、販路開拓までを請け負う。",
     "profile": {
       "businesses": [
         {
@@ -53535,7 +53712,29 @@
       "kind": "header",
       "source": "https://joconne.com/wp-content/uploads/2025/07/logo1.png?1793576424",
       "checkedAt": "2026-11"
-    }
+    },
+    "history": [
+      {
+        "date": "2019-08",
+        "text": "株式会社ジョコネ。を設立",
+        "source": "https://prtimes.jp/main/html/rd/p/000000001.000052754.html"
+      },
+      {
+        "date": "2019-12-20",
+        "text": "尿もれ改善「底トレ LINEでパーソナル」のクラウドファンディングを開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000001.000052754.html"
+      },
+      {
+        "date": "2020-09-01",
+        "text": "オンライン産後ボディケア「ジョコネ。クラブ」を開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000003.000052754.html"
+      },
+      {
+        "date": "2024-12",
+        "text": "経産省の実証事業で3社の職場にナプキン無償提供装置を設置",
+        "source": "https://www.meti.go.jp/policy/economy/jinzai/diversity/femtech/assets/pdf/project_result_66.pdf"
+      }
+    ]
   },
   {
     "id": "6021001060752",
@@ -54062,10 +54261,12 @@
     ],
     "sources": [
       "https://folka.co.jp/",
-      "https://folka.co.jp/company/"
+      "https://folka.co.jp/company/",
+      "https://folka.co.jp/app-device/",
+      "https://folka.co.jp/%e5%8c%bb%e7%99%82%e6%a9%9f%e5%99%a8%e5%8a%a9%e6%88%90%e9%87%91%e3%81%ab%e6%8e%a1%e6%8a%9e/"
     ],
     "updatedAt": "2026-12",
-    "overview": "2020年9月設立。精神科専門医で産業医の吉田篤史が代表を務め、首都圏の企業向けに精神科医が直接担う産業医サービスを提供する。訪問・面談、休職・復職支援、衛生委員会、ストレスチェックから健康経営支援までを担い、産業医契約のない企業も使えるスポット復職面談や、管理職向けラインケアなどのメンタルヘルス研修も手がける。個人向けには東日本橋で知能検査・発達特性検査を実施。マインドフルな記録でやめたい習慣の改善を支える自社アプリ「ゆるめいと」も開発する。",
+    "overview": "2020年9月に設立された東京都中央区（東日本橋）の企業で、精神科専門医の産業医が代表を務める。首都圏の企業向けに精神科医が直接担う産業医サービスを提供し、訪問・面談、休職・復職支援、衛生委員会、ストレスチェックから健康経営支援までを手がける。産業医契約のない企業も使えるスポット復職面談や、管理職向けラインケアなどのメンタルヘルス研修も行う。個人向けには知能検査（WAIS-IV）と発達特性の検査を実施。セルフケアアプリ「ゆるめいと」を自社開発し、東京都の助成でアルコール依存症治療用アプリの試作にも取り組む。",
     "highlight": "2025年2月に東京都医療機器開発助成金、9月に東京都創業助成事業に採択",
     "profile": {
       "businesses": [
@@ -54126,7 +54327,29 @@
       "kind": "header",
       "source": "https://folka.co.jp/wp-content/themes/folka/library/images/common/logo.webp",
       "checkedAt": "2026-11"
-    }
+    },
+    "history": [
+      {
+        "date": "2020-09-23",
+        "text": "Folka株式会社を設立",
+        "source": "https://folka.co.jp/company/"
+      },
+      {
+        "date": "2023-11-22",
+        "text": "ものづくり補助金によるアプリ初期版が完成し補助金の交付を受ける",
+        "source": "https://folka.co.jp/monodukuri-hojo/"
+      },
+      {
+        "date": "2024-12",
+        "text": "医療機器特化のアクセラレーター「MedTech Angels Season 4」に採択",
+        "source": "https://folka.co.jp/medtech-angels-season-4%e3%81%ab%e6%8e%a1%e6%8a%9e/"
+      },
+      {
+        "date": "2025-02",
+        "text": "東京都の医療機器産業参入促進助成事業に採択",
+        "source": "https://folka.co.jp/%e5%8c%bb%e7%99%82%e6%a9%9f%e5%99%a8%e5%8a%a9%e6%88%90%e9%87%91%e3%81%ab%e6%8e%a1%e6%8a%9e/"
+      }
+    ]
   },
   {
     "id": "7011001155370",
@@ -54737,10 +54960,18 @@
       "https://sogyotecho.jp/news/20240308vie/",
       "https://www.viestyle.co.jp/company/",
       "https://www.viestyle.co.jp/news/",
-      "https://vie.style/"
+      "https://vie.style/",
+      "https://www.viestyle.co.jp/news/vie/",
+      "https://www.viestyle.co.jp/news/vie-tunes/",
+      "https://www.viestyle.co.jp/news/fundraising-series-a1/",
+      "https://www.viestyle.co.jp/news/vie-eeg-headphone/",
+      "https://www.viestyle.co.jp/news/eeg/",
+      "https://www.viestyle.co.jp/news/rebase/",
+      "https://www.viestyle.co.jp/news/vie-pod/",
+      "https://www.viestyle.co.jp/news/zen-night-tokyo/"
     ],
     "updatedAt": "2026-12",
-    "overview": "ワーナーミュージックやEvernoteを経た今村泰彦が設立した鎌倉拠点のニューロテクノロジー企業（旧VIE STYLE）。日常的に脳波を計測できるイヤホン型・ヘッドホン型の脳波計と、特定の脳波帯域を増強・減衰するよう設計した「ニューロミュージック」を組み合わせ、利用者を集中やリラックス状態へ導く。アプリ「VIE Tunes」や脳波解析モジュールを企業・研究機関にも提供する。オフィス向けニューロミュージック生成システムの導入や、寺院・博物館での夜間イベント「ZEN NIGHT」も手がける。",
+    "overview": "神奈川県鎌倉市に本社を置くニューロテクノロジー企業で、2023年11月にVIE STYLEから現社名に変更した。耳や頭皮から脳波を測れるイヤホン型・ヘッドホン型の脳波計と脳波解析ソフトウェアを開発し、研究者にも提供する。特定の脳波帯域を増強・減衰するよう設計した「ニューロミュージック」を、2023年12月公開のアプリ「VIE Tunes」、オフィス向けの生成システム、可動式ブース「VIE POD」で届け、寺院や博物館での夜間イベント「ZEN NIGHT」も開く。製薬会社や大学病院と医療分野の共同研究も進める。",
     "profile": {
       "businesses": [
         {
@@ -54813,7 +55044,49 @@
       "source": "https://prtimes.jp/data/corp/67474/tmp-5df70e1a08ae08a29660f5a4b1d3577c-6d9cd22af239a093e2aa0e7cfb1e2822.jpg",
       "checkedAt": "2026-11",
       "shape": "square"
-    }
+    },
+    "history": [
+      {
+        "date": "2013-08",
+        "text": "現VIE株式会社を設立",
+        "source": "https://prtimes.jp/main/html/rd/p/000000058.000067474.html"
+      },
+      {
+        "date": "2022-01",
+        "text": "総額約1.8億円の資金調達を完了",
+        "source": "https://www.viestyle.co.jp/news/series-a-round/"
+      },
+      {
+        "date": "2023-01",
+        "text": "研究者向けにイヤホン型脳波計と脳波解析プログラムの販売を開始",
+        "source": "https://www.viestyle.co.jp/news/eeg/"
+      },
+      {
+        "date": "2023-11-27",
+        "text": "社名をVIE STYLEからVIEに変更",
+        "source": "https://www.viestyle.co.jp/news/vie/"
+      },
+      {
+        "date": "2023-12",
+        "text": "脳チューニング音楽アプリ「VIE Tunes」をローンチ",
+        "source": "https://www.viestyle.co.jp/news/vie-tunes/"
+      },
+      {
+        "date": "2024-03",
+        "text": "シリーズA1ラウンドで3.05億円を調達",
+        "source": "https://www.viestyle.co.jp/news/fundraising-series-a1/"
+      },
+      {
+        "date": "2024-09",
+        "text": "コクヨ・東京建物と可動式ブース「VIE POD」の販売を開始（10月3日発表）",
+        "source": "https://www.viestyle.co.jp/news/vie-pod/"
+      },
+      {
+        "date": "2025-11-27",
+        "text": "ヘッドホン型脳波計「VIE EEG Headphone」の予約販売を開始",
+        "source": "https://www.viestyle.co.jp/news/vie-eeg-headphone/"
+      }
+    ]
   },
   {
     "id": "3010401165644",

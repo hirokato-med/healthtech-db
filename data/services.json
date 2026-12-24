@@ -46166,10 +46166,25 @@
     "startedYear": null,
     "status": "提供中",
     "sources": [
-      "https://sustainableme.co.jp/service"
+      "https://sustainableme.co.jp/service",
+      "https://prtimes.jp/main/html/rd/p/000000019.000072915.html"
     ],
-    "updatedAt": "2026-10",
-    "type": "health-management-certification"
+    "updatedAt": "2026-12",
+    "type": "health-management-certification",
+    "knownSince": "2025-12-22",
+    "knownSinceSource": "https://prtimes.jp/main/html/rd/p/000000019.000072915.html",
+    "milestones": [
+      {
+        "date": "2025-12",
+        "text": "wellmanagerがWell-being & Age-tech 2025 Award審査員特別賞を受賞",
+        "source": "https://prtimes.jp/main/html/rd/p/000000019.000072915.html"
+      },
+      {
+        "date": "2025-12-23",
+        "text": "wellmanagerを軸にNEXs Tokyo「DIVE」最優秀企業賞の受賞を発表",
+        "source": "https://prtimes.jp/main/html/rd/p/000000020.000072915.html"
+      }
+    ]
   },
   {
     "id": "b-73247dbb",
@@ -46498,10 +46513,31 @@
     "status": "提供中",
     "sources": [
       "https://o-gai.co.jp/",
-      "https://o-gai.co.jp/#service"
+      "https://o-gai.co.jp/#service",
+      "https://prtimes.jp/main/html/rd/p/000000001.000162719.html",
+      "https://prtimes.jp/main/html/rd/p/000000008.000162719.html"
     ],
-    "updatedAt": "2026-10",
-    "type": "dental-visiting-checkup"
+    "updatedAt": "2026-12",
+    "type": "dental-visiting-checkup",
+    "knownSince": "2025-05-19",
+    "knownSinceSource": "https://prtimes.jp/main/html/rd/p/000000001.000162719.html",
+    "milestones": [
+      {
+        "date": "2025-08-21",
+        "text": "大阪・南港ATCでO-Gaiによる企業従業員向け歯科健診の実証を実施",
+        "source": "https://prtimes.jp/main/html/rd/p/000000007.000162719.html"
+      },
+      {
+        "date": "2025-09",
+        "text": "マグチグループの協力で医科・歯科ワンストップ企業健診のPoCを実施",
+        "source": "https://prtimes.jp/main/html/rd/p/000000008.000162719.html"
+      },
+      {
+        "date": "2026-02-25",
+        "text": "堺市・タマノイ酢と「企業・市民健診」実証実験を実施",
+        "source": "https://prtimes.jp/main/html/rd/p/000000021.000162719.html"
+      }
+    ]
   },
   {
     "id": "b-d1e43785",
@@ -46652,10 +46688,32 @@
     "status": "提供中",
     "sources": [
       "https://yourkins.com/shop/products/all",
-      "https://yourkins.com/"
+      "https://yourkins.com/",
+      "https://prtimes.jp/main/html/rd/p/000000010.000048644.html",
+      "https://prtimes.jp/main/html/rd/p/000000012.000048644.html",
+      "https://prtimes.jp/main/html/rd/p/000000141.000048644.html"
     ],
-    "updatedAt": "2026-10",
-    "type": "d2c-nutrition-food-brand"
+    "updatedAt": "2026-12",
+    "type": "d2c-nutrition-food-brand",
+    "knownSince": "2020-10",
+    "knownSinceSource": "https://prtimes.jp/main/html/rd/p/000000010.000048644.html",
+    "milestones": [
+      {
+        "date": "2020-10-14",
+        "text": "六本木のセレクトショップ「RESTIR」で取り扱いを開始",
+        "source": "https://prtimes.jp/main/html/rd/p/000000010.000048644.html"
+      },
+      {
+        "date": "2020-10-21",
+        "text": "菌ケアの先行美容液「KINS BOOSTER」を発売",
+        "source": "https://prtimes.jp/main/html/rd/p/000000009.000048644.html"
+      },
+      {
+        "date": "2026-07-13",
+        "text": "アッカーマンシア菌配合サプリ「GLP-AKK1」を発売",
+        "source": "https://prtimes.jp/main/html/rd/p/000000141.000048644.html"
+      }
+    ]
   },
   {
     "id": "b-f168c5ac",
@@ -47205,16 +47263,42 @@
     "category": "medical-management-support",
     "description": "M&Aなどでグループに加わった病院の経営を支援する子会社の事業。北海道の札幌東和病院や桑園中央病院、静和記念病院などをパートナーとし、医療・看護・介護・調剤を同一グループでつなぐ地域医療モデルを目指す。",
     "hp": "https://www.chcp.jp/about/",
-    "startedYear": null,
+    "startedYear": 2019,
     "status": "提供中",
     "sources": [
       "https://www.chcp.jp/about/",
       "https://www.chcp.jp/chcp-partners/",
-      "https://www.chcp.jp/"
+      "https://www.chcp.jp/",
+      "https://www.chcp.jp/news/news-1225/"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "type": "hospital-turnaround",
-    "formerName": "病院の経営支援（M&A・グループ化）"
+    "formerName": "病院の経営支援（M&A・グループ化）",
+    "startedAt": "2019-07",
+    "startBasis": "2019年7月31日の同社のお知らせに「今回、新たに中小規模の病院に対する経営支援を開始致しました」とある（相手は熊谷外科病院を運営する医療法人同愛会）。",
+    "startSource": "https://www.chcp.jp/news/news-1225/",
+    "milestones": [
+      {
+        "date": "2020-09-30",
+        "text": "CHCP-HPを通じた社会医療法人熊谷総合病院への経営支援を公表",
+        "source": "https://www.chcp.jp/news/news-1227/"
+      },
+      {
+        "date": "2021-09-30",
+        "text": "CHCP-HPを通じた医療法人桑園中央病院への経営支援を公表",
+        "source": "https://www.chcp.jp/news/news-1229/"
+      },
+      {
+        "date": "2025-10-01",
+        "text": "CHCP-HPを通じた医療法人西福岡病院への経営支援を公表",
+        "source": "https://www.chcp.jp/news/news-4837/"
+      },
+      {
+        "date": "2025-12-03",
+        "text": "CHCP-HPと連携した医療法人札幌東和病院への経営支援を公表",
+        "source": "https://www.chcp.jp/news/news-4850/"
+      }
+    ]
   },
   {
     "id": "b-608eaddb",
@@ -47228,11 +47312,36 @@
     "status": "提供中",
     "sources": [
       "https://www.chcp.jp/about/",
-      "https://www.chcp.jp/"
+      "https://www.chcp.jp/",
+      "https://www.chcp.jp/news/news-1239/"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "type": "pharmacy-chain-operation",
-    "formerName": "調剤薬局の経営支援"
+    "formerName": "調剤薬局の経営支援",
+    "knownSince": "2017-09-01",
+    "knownSinceSource": "https://www.chcp.jp/news/news-1239/",
+    "milestones": [
+      {
+        "date": "2017-09",
+        "text": "CHCPファーマシーを通じ有限会社ケイ・アイ・ティーの株式を取得",
+        "source": "https://www.chcp.jp/news/news-1239/"
+      },
+      {
+        "date": "2017-12",
+        "text": "CHCPファーマシーを通じ株式会社キュアメディカルの株式を取得",
+        "source": "https://www.chcp.jp/news/news-1240/"
+      },
+      {
+        "date": "2018-02",
+        "text": "田無薬品が運営する調剤薬局3店舗の事業を譲受",
+        "source": "https://www.chcp.jp/news/news-1241/"
+      },
+      {
+        "date": "2020-07",
+        "text": "ロングライフグループの調剤薬局9店舗の事業を譲受",
+        "source": "https://www.chcp.jp/news/news-1256/"
+      }
+    ]
   },
   {
     "id": "b-b7bbf135",
@@ -47246,23 +47355,47 @@
     "status": "提供中",
     "sources": [
       "https://www.chcp.jp/about/",
-      "https://www.chcp.jp/chcp-partners/"
+      "https://www.chcp.jp/chcp-partners/",
+      "https://www.chcp.jp/wp-content/uploads/2021/02/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf",
+      "https://www.chcp.jp/news/news-3456/"
     ],
-    "updatedAt": "2026-10",
+    "updatedAt": "2026-12",
     "type": "visiting-nursing-bpo",
     "formerName": "在宅サービス（訪問看護等）の経営支援",
     "milestones": [
+      {
+        "date": "2021-03",
+        "text": "子会社CHCP-HNによるN・フィールド株式の公開買付けが成立",
+        "source": "https://www.chcp.jp/wp-content/uploads/2021/03/20210324_%E8%B2%B7%E4%BB%98%E7%B5%90%E6%9E%9C%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_CHCP.pdf"
+      },
       {
         "date": "2022-12",
         "text": "ケアプロ株式会社の在宅医療事業（ケアプロ在宅医療株式会社）を株式会社CHCPナーシングケアが譲り受け",
         "source": "https://carepro.co.jp/company/history/"
       },
       {
+        "date": "2023-06",
+        "text": "在宅系5拠点を運営するつつじヶ丘在宅総合センターの株式を取得",
+        "source": "https://www.chcp.jp/news/news-1210/"
+      },
+      {
+        "date": "2023-08",
+        "text": "訪問看護の楓の風在宅療養支援株式会社の株式を取得",
+        "source": "https://www.chcp.jp/news/news-1211/"
+      },
+      {
+        "date": "2024-11",
+        "text": "ケアプロ在宅医療と「つむぐホスピスホーム熊谷」を開設",
+        "source": "https://www.chcp.jp/news/news-3456/"
+      },
+      {
         "date": "2026-02-18",
         "text": "株式会社らくらケアの株式を取得",
         "source": "https://www.chcp.jp/news/news-4940/"
       }
-    ]
+    ],
+    "knownSince": "2021-02-05",
+    "knownSinceSource": "https://www.chcp.jp/wp-content/uploads/2021/02/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf"
   },
   {
     "id": "b-6e4dd4a3",
@@ -47536,10 +47669,22 @@
     "startedYear": null,
     "status": "提供中",
     "sources": [
-      "https://medistep.jp/company/profile/"
+      "https://medistep.jp/company/profile/",
+      "https://www.ouchino-caretaxi.jp/news/%e3%83%9b%e3%83%bc%e3%83%a0%e3%83%9a%e3%83%bc%e3%82%b8%e3%82%92%e3%83%aa%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%a2%e3%83%ab%e3%81%84%e3%81%9f%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+      "https://www.ouchino-caretaxi.jp/company/",
+      "https://medistep.jp/service-msp/"
     ],
-    "updatedAt": "2026-10",
-    "type": "private-ambulance-event-aid"
+    "updatedAt": "2026-12",
+    "type": "private-ambulance-event-aid",
+    "knownSince": "2026-03-31",
+    "knownSinceSource": "https://www.ouchino-caretaxi.jp/news/%e3%83%9b%e3%83%bc%e3%83%a0%e3%83%9a%e3%83%bc%e3%82%b8%e3%82%92%e3%83%aa%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%a2%e3%83%ab%e3%81%84%e3%81%9f%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+    "milestones": [
+      {
+        "date": "2026-05-22",
+        "text": "東京消防庁から患者等搬送事業者の認定を取得",
+        "source": "https://www.tfd.metro.tokyo.lg.jp/kouhyou/seido/kanjahanso04_ninteiitiran.html"
+      }
+    ]
   },
   {
     "id": "b-a0fdcc73",
@@ -47655,10 +47800,14 @@
     "startedYear": null,
     "status": "提供中",
     "sources": [
-      "https://medi-blanca.co.jp/company/"
+      "https://medi-blanca.co.jp/company/",
+      "https://medi-blanca.co.jp/jinzai-nurse/"
     ],
-    "updatedAt": "2026-10",
-    "type": "medical-staffing-agency"
+    "updatedAt": "2026-12",
+    "type": "medical-staffing-agency",
+    "knownSince": "2026-04",
+    "knownSinceSource": "https://medi-blanca.co.jp/jinzai-nurse/",
+    "milestones": []
   },
   {
     "id": "b-ef62a048",
@@ -48126,13 +48275,39 @@
     "category": "home-visit-nursing",
     "description": "会社概要PDF（2026年10月1日時点）で236事業所",
     "hp": "https://www.nfield.co.jp/pdf/company-profile_2026-10-01.pdf",
-    "startedYear": null,
+    "startedYear": 2003,
     "status": "提供中",
     "sources": [
-      "https://www.nfield.co.jp/pdf/company-profile_2026-10-01.pdf"
+      "https://www.nfield.co.jp/pdf/company-profile_2026-10-01.pdf",
+      "https://www.nfield.co.jp/features/company/"
     ],
-    "updatedAt": "2026-10",
-    "type": "psychiatric-visiting-nursing"
+    "updatedAt": "2026-12",
+    "type": "psychiatric-visiting-nursing",
+    "startedAt": "2003-03",
+    "startBasis": "会社概要の沿革に「2003年3月 本社（大阪市中央区内淡路町）に訪問看護ステーション デューン（本店）を開設。」とある。",
+    "startSource": "https://www.nfield.co.jp/features/company/",
+    "milestones": [
+      {
+        "date": "2010-08",
+        "text": "北海道・東北の拠点として札幌市に訪問看護ステーションを開設",
+        "source": "https://www.nfield.co.jp/features/company/"
+      },
+      {
+        "date": "2010-11",
+        "text": "関東の拠点として東京都杉並区に訪問看護ステーションを開設",
+        "source": "https://www.nfield.co.jp/features/company/"
+      },
+      {
+        "date": "2013-08",
+        "text": "東京証券取引所マザーズに上場",
+        "source": "https://www.nfield.co.jp/features/company/"
+      },
+      {
+        "date": "2021-03",
+        "text": "CHCP-HNによるN・フィールド株式の公開買付けが成立",
+        "source": "https://www.chcp.jp/wp-content/uploads/2021/03/20210324_%E8%B2%B7%E4%BB%98%E7%B5%90%E6%9E%9C%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_CHCP.pdf"
+      }
+    ]
   },
   {
     "id": "b-4914c5e2",
@@ -48142,13 +48317,26 @@
     "category": "home-visit-nursing",
     "description": "訪問看護を全国で展開するN・フィールドが、障害者総合支援法・児童福祉法に基づいて行う指定特定・障害児相談支援事業。障害のある人や障害児が福祉サービスを使うための利用計画づくりなどを支える。",
     "hp": "https://www.nfield.co.jp/pdf/company-profile_2026-10-01.pdf",
-    "startedYear": null,
+    "startedYear": 2019,
     "status": "提供中",
     "sources": [
-      "https://www.nfield.co.jp/pdf/company-profile_2026-10-01.pdf"
+      "https://www.nfield.co.jp/pdf/company-profile_2026-10-01.pdf",
+      "https://www.nfield.co.jp/news/detail/article-56/",
+      "https://www.nfield.co.jp/news/detail/article-174/",
+      "https://www.nfield.co.jp/service/dandlife/"
     ],
-    "updatedAt": "2026-10",
-    "type": "severe-disability-home-care"
+    "updatedAt": "2026-12",
+    "type": "severe-disability-home-care",
+    "startedAt": "2019-05-01",
+    "startBasis": "同社のお知らせに「令和元年5月1日、指定特定相談支援事業所『Social work office D&Life』を開設致しました」とあり、「新たな特定相談支援事業」と書いている。",
+    "startSource": "https://www.nfield.co.jp/news/detail/article-56/",
+    "milestones": [
+      {
+        "date": "2020-11-01",
+        "text": "「D&Life東大阪」を開設し、既存拠点を「D&Life福岡」に改称",
+        "source": "https://www.nfield.co.jp/news/detail/article-174/"
+      }
+    ]
   },
   {
     "id": "b-ad064b8d",
