@@ -1,5 +1,47 @@
 [
   {
+    "id": "000002098.000004237",
+    "title": "賞金100万円の大型イベント「MIXPO AWARD 2026」最終決戦・授賞式を開催！今年の“トップオブミクチャ”は山本紗彩に決定",
+    "url": "https://prtimes.jp/main/html/rd/p/000002098.000004237.html",
+    "company": "DONUTS",
+    "companyId": null,
+    "publishedAt": "2026-12-26T19:00:01.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "out",
+    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
+    "tierBy": "rule"
+  },
+  {
+    "id": "000000293.000128707",
+    "title": "【日本医師会】お年玉プレゼント企画を実施中！クロスワードクイズを解いて、映画チケットなどをゲットしよう！",
+    "url": "https://prtimes.jp/main/html/rd/p/000000293.000128707.html",
+    "company": "公益社団法人日本医師会",
+    "companyId": null,
+    "publishedAt": "2026-12-26T16:00:02.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "list",
+    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
+    "tierBy": "rule"
+  },
+  {
+    "id": "000000063.000098762",
+    "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
+    "url": "https://prtimes.jp/main/html/rd/p/000000063.000098762.html",
+    "company": "パパゲーノ",
+    "companyId": null,
+    "publishedAt": "2026-12-26T15:00:02.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "list",
+    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
+    "tierBy": "rule"
+  },
+  {
     "id": "000001810.000006302",
     "title": "【WEB限定】ハワイ発パワーストーン専門店「マルラニハワイ」より、「金運と厄除けの浄化パック 2027」、期間限定で発売開始！",
     "url": "https://prtimes.jp/main/html/rd/p/000001810.000006302.html",
@@ -8,10 +50,10 @@
     "publishedAt": "2026-12-26T14:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000585.000027235",
@@ -22,10 +64,10 @@
     "publishedAt": "2026-12-26T11:50:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000584.000027235",
@@ -36,10 +78,10 @@
     "publishedAt": "2026-12-26T11:50:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000030.000150076",
@@ -50,10 +92,10 @@
     "publishedAt": "2026-12-26T11:30:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000002374.000032951",
@@ -64,10 +106,10 @@
     "publishedAt": "2026-12-26T10:30:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000447.000134689",
@@ -78,10 +120,10 @@
     "publishedAt": "2026-12-26T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000903.000014333",
@@ -91,12 +133,12 @@
     "companyId": "4011001105758",
     "publishedAt": "2026-12-26T09:30:02.000Z",
     "category": "femtech",
+    "categoryBy": "company",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "company"
+    "enriched": true
   },
   {
     "id": "000000065.000157192",
@@ -106,12 +148,12 @@
     "companyId": null,
     "publishedAt": "2026-12-26T09:00:02.000Z",
     "category": "medical-cosmetic",
+    "categoryBy": "title",
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
     "tierBy": "rule",
-    "categoryBy": "title"
+    "enriched": true
   },
   {
     "id": "000000157.000046506",
@@ -122,10 +164,10 @@
     "publishedAt": "2026-12-26T09:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000080.000192361",
@@ -136,10 +178,10 @@
     "publishedAt": "2026-12-26T08:50:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000188.000166170",
@@ -5621,48 +5663,6 @@
     "company": "クリーク･アンド･リバー社",
     "companyId": null,
     "publishedAt": "2026-12-22T18:30:02.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
-  },
-  {
-    "id": "000001957.000080053",
-    "title": "1月12日(火) AndTech「データセンター・大型設備の騒音対策に向けた吸音・遮音技術の基礎と部材選定」Zoomセミナーを開講予定",
-    "url": "https://prtimes.jp/main/html/rd/p/000001957.000080053.html",
-    "company": "AndTech",
-    "companyId": null,
-    "publishedAt": "2026-12-22T18:07:01.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
-  },
-  {
-    "id": "000001956.000080053",
-    "title": "1月12日(火) AndTech「高発熱半導体向け ヒートスプレッダ材料・TIMと高熱伝導化」Zoomセミナーを開講予定",
-    "url": "https://prtimes.jp/main/html/rd/p/000001956.000080053.html",
-    "company": "AndTech",
-    "companyId": null,
-    "publishedAt": "2026-12-22T18:05:09.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
-  },
-  {
-    "id": "000000025.000191510",
-    "title": "Pimax Crystal Light / Crystal Super｜Face_Tracker Air セットアップ・使用ガイド",
-    "url": "https://prtimes.jp/main/html/rd/p/000000025.000191510.html",
-    "company": "Pimax Technology (Hangzhou) Co., Ltd.",
-    "companyId": null,
-    "publishedAt": "2026-12-22T18:00:01.000Z",
     "category": null,
     "source": "prtimes",
     "enriched": true,
