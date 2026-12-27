@@ -1,5 +1,33 @@
 [
   {
+    "id": "000004467.000072793",
+    "title": "【岡山大学】岡山県内の感染状況・医療提供体制の分析について（2026年12月14日現在）",
+    "url": "https://prtimes.jp/main/html/rd/p/000004467.000072793.html",
+    "company": "国立大学法人岡山大学",
+    "companyId": null,
+    "publishedAt": "2026-12-27T23:35:55.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "list",
+    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
+    "tierBy": "rule"
+  },
+  {
+    "id": "000000001.000197427",
+    "title": "365日、夜間・早朝・休日診療の小児科「こどもの医療 世田谷」、2027年1月1日上野毛で開院",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000197427.html",
+    "company": "こどもの医療 世田谷",
+    "companyId": null,
+    "publishedAt": "2026-12-27T18:58:36.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "list",
+    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
+    "tierBy": "rule"
+  },
+  {
     "id": "000000315.000137731",
     "title": "【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍",
     "url": "https://prtimes.jp/main/html/rd/p/000000315.000137731.html",
@@ -8,10 +36,10 @@
     "publishedAt": "2026-12-27T11:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000005.000106441",
@@ -21,12 +49,12 @@
     "companyId": null,
     "publishedAt": "2026-12-27T10:00:02.000Z",
     "category": "nursing",
+    "categoryBy": "title",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "title"
+    "enriched": true
   },
   {
     "id": "000000079.000144554",
@@ -37,10 +65,10 @@
     "publishedAt": "2026-12-27T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000906.000014333",
@@ -50,12 +78,12 @@
     "companyId": "4011001105758",
     "publishedAt": "2026-12-27T09:30:01.000Z",
     "category": "femtech",
+    "categoryBy": "company",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "company"
+    "enriched": true
   },
   {
     "id": "000000022.000126973",
@@ -65,12 +93,12 @@
     "companyId": "8010501030529",
     "publishedAt": "2026-12-27T07:00:01.000Z",
     "category": "telemedicine",
+    "categoryBy": "company",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "company"
+    "enriched": true
   },
   {
     "id": "000002098.000004237",
@@ -5642,34 +5670,5 @@
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
     "tierBy": "rule",
     "enriched": true
-  },
-  {
-    "id": "000000025.000152066",
-    "title": "日本介護システム㈱代表・大友俊雄 初の著書『老後こそ幸せな未来』を12月22日発売",
-    "url": "https://prtimes.jp/main/html/rd/p/000000025.000152066.html",
-    "company": "日本介護システム株式会社",
-    "companyId": null,
-    "publishedAt": "2026-12-22T21:00:03.000Z",
-    "category": "nursing",
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "list",
-    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule",
-    "categoryBy": "title"
-  },
-  {
-    "id": "000000698.000004256",
-    "title": "【愛媛・松山】三福福祉事業団、株式会社かがやき総合保険企画が開催する車椅子寄贈式に参加",
-    "url": "https://prtimes.jp/main/html/rd/p/000000698.000004256.html",
-    "company": "三福グループ",
-    "companyId": null,
-    "publishedAt": "2026-12-22T20:07:12.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "list",
-    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
   }
 ]
