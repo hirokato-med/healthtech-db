@@ -2203,6 +2203,55 @@
   "code": "2796",
   "reports": [
    {
+    "fiscalYear": "",
+    "quarter": "Q2",
+    "label": " 第2四半期（中間期）",
+    "date": "2026-12-28",
+    "title": "令和９年５月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+    "consolidated": true,
+    "current": {
+     "revenue": 34655,
+     "operatingIncome": 358,
+     "ordinaryIncome": 283,
+     "netIncome": -23
+    },
+    "prior": {
+     "revenue": 33602,
+     "operatingIncome": 399,
+     "ordinaryIncome": 328,
+     "netIncome": 111
+    },
+    "forecast": {
+     "revenue": 70604,
+     "operatingIncome": 1014,
+     "ordinaryIncome": 736,
+     "netIncome": 11
+    },
+    "months": 6,
+    "priorMonths": 6,
+    "changes": {
+     "revenue": 3.1,
+     "operatingIncome": -10.2,
+     "ordinaryIncome": -13.7
+    },
+    "exact": {
+     "current": {
+      "revenue": 34655,
+      "operatingIncome": 358,
+      "ordinaryIncome": 283,
+      "netIncome": -23
+     },
+     "prior": {
+      "revenue": 33602,
+      "operatingIncome": 399,
+      "ordinaryIncome": 328,
+      "netIncome": 111
+     }
+    },
+    "pdf": "https://www.release.tdnet.info/inbs/140120261225504033.pdf",
+    "source": "TDnet XBRL"
+   },
+   {
     "fiscalYear": "2027年5月期",
     "quarter": "Q1",
     "label": "2027年5月期 第1四半期",
