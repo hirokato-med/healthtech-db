@@ -1,5 +1,19 @@
 [
   {
+    "id": "000002101.000004237",
+    "title": "『Mr.都市伝説 関暁夫の裏都市伝説』、新作「呪い地」全17話を1月1日(金・祝)より「タテドラ」で配信開始",
+    "url": "https://prtimes.jp/main/html/rd/p/000002101.000004237.html",
+    "company": "DONUTS",
+    "companyId": null,
+    "publishedAt": "2027-01-01T19:00:01.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "out",
+    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
+    "tierBy": "rule"
+  },
+  {
     "id": "000000710.000042258",
     "title": "新年は暮らしも備えも見直そう。KEYUCA「2027年NEW YEAR フェア」1月1日（金）から開催！",
     "url": "https://prtimes.jp/main/html/rd/p/000000710.000042258.html",
@@ -8,10 +22,10 @@
     "publishedAt": "2027-01-01T13:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000001.000197319",
@@ -22,10 +36,10 @@
     "publishedAt": "2027-01-01T11:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000689.000013584",
@@ -36,10 +50,10 @@
     "publishedAt": "2027-01-01T11:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000190.000166170",
@@ -49,12 +63,12 @@
     "companyId": "7010001165248",
     "publishedAt": "2027-01-01T10:53:42.000Z",
     "category": "femtech",
+    "categoryBy": "company",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "company"
+    "enriched": true
   },
   {
     "id": "000000041.000112568",
@@ -65,10 +79,10 @@
     "publishedAt": "2027-01-01T10:52:47.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "動物医療・ペットの話題で、人のヘルスケア事業の変化ではない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000035.000187185",
@@ -78,12 +92,12 @@
     "companyId": null,
     "publishedAt": "2027-01-01T10:10:01.000Z",
     "category": "medical-cosmetic",
+    "categoryBy": "title",
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
     "tierBy": "rule",
-    "categoryBy": "title"
+    "enriched": true
   },
   {
     "id": "000000043.000154150",
@@ -94,10 +108,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000104.000154880",
@@ -108,10 +122,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "list",
     "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000033.000153412",
@@ -122,10 +136,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000003.000185597",
@@ -136,10 +150,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000093.000116406",
@@ -150,10 +164,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000001180.000099487",
@@ -164,10 +178,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000002.000196490",
@@ -178,10 +192,10 @@
     "publishedAt": "2027-01-01T10:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000191.000092153",
@@ -192,10 +206,10 @@
     "publishedAt": "2027-01-01T09:46:05.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000002.000110466",
@@ -206,10 +220,10 @@
     "publishedAt": "2027-01-01T09:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000001563.000036112",
@@ -220,10 +234,10 @@
     "publishedAt": "2027-01-01T09:00:02.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000212.000033658",
@@ -1396,7 +1410,7 @@
   },
   {
     "id": "000000138.000121749",
-    "title": "国内企業のAI導入事例66件を、業界と効果から探せるページを公開",
+    "title": "国内企業のAI導入事例66件を公開｜業界別・大手から中小まで幅広く検索可能",
     "url": "https://prtimes.jp/main/html/rd/p/000000138.000121749.html",
     "company": "株式会社Emposy",
     "companyId": null,
@@ -5651,19 +5665,5 @@
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
     "tierBy": "rule",
     "enriched": true
-  },
-  {
-    "id": "000000013.000090804",
-    "title": "理論のその先へ。システミックデザインの実践知が集結する「Systemic Design Day 2027」が2月11日（木・祝）に開催",
-    "url": "https://prtimes.jp/main/html/rd/p/000000013.000090804.html",
-    "company": "株式会社ACTANT",
-    "companyId": null,
-    "publishedAt": "2026-12-24T16:50:01.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
   }
 ]
