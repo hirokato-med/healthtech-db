@@ -1,5 +1,33 @@
 [
   {
+    "id": "000000107.000156929",
+    "title": "奉優会、旧北烏山地区会館を活用した障がい者グループホーム「HOUPE 共同生活援助 北烏山」を世田谷区に開所",
+    "url": "https://prtimes.jp/main/html/rd/p/000000107.000156929.html",
+    "company": "社会福祉法人奉優会",
+    "companyId": null,
+    "publishedAt": "2027-01-02T10:00:01.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "list",
+    "reason": "ヘルスケアと関係はあるが、タイトルからは事業上の大きな変化が読み取れない（自動判定）",
+    "tierBy": "rule"
+  },
+  {
+    "id": "000000018.000155883",
+    "title": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開",
+    "url": "https://prtimes.jp/main/html/rd/p/000000018.000155883.html",
+    "company": "がばいAIコンサルティング株式会社",
+    "companyId": null,
+    "publishedAt": "2027-01-02T09:00:01.000Z",
+    "category": null,
+    "source": "prtimes",
+    "enriched": true,
+    "tier": "out",
+    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
+    "tierBy": "rule"
+  },
+  {
     "id": "000002101.000004237",
     "title": "『Mr.都市伝説 関暁夫の裏都市伝説』、新作「呪い地」全17話を1月1日(金・祝)より「タテドラ」で配信開始",
     "url": "https://prtimes.jp/main/html/rd/p/000002101.000004237.html",
@@ -8,10 +36,10 @@
     "publishedAt": "2027-01-01T19:00:01.000Z",
     "category": null,
     "source": "prtimes",
-    "enriched": true,
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
+    "tierBy": "rule",
+    "enriched": true
   },
   {
     "id": "000000710.000042258",
@@ -5637,33 +5665,5 @@
     "tier": "out",
     "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
     "tierBy": "rule"
-  },
-  {
-    "id": "000002875.000002296",
-    "title": "マルチテナント型物流施設「（仮称）DPL栃木小山」着工",
-    "url": "https://prtimes.jp/main/html/rd/p/000002875.000002296.html",
-    "company": "大和ハウス工業株式会社",
-    "companyId": null,
-    "publishedAt": "2026-12-24T16:55:26.000Z",
-    "category": null,
-    "source": "prtimes",
-    "enriched": true,
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule"
-  },
-  {
-    "id": "000004457.000072793",
-    "title": "【岡山大学】岡山大学総合技術部 TCカレッジ「令和8年度TC論文発表会（鹿田キャンパス）」を開催",
-    "url": "https://prtimes.jp/main/html/rd/p/000004457.000072793.html",
-    "company": "国立大学法人岡山大学",
-    "companyId": null,
-    "publishedAt": "2026-12-24T16:51:04.000Z",
-    "category": null,
-    "source": "prtimes",
-    "tier": "out",
-    "reason": "タイトルからはヘルスケアの事業・製品・制度との直接の関係が読み取れない",
-    "tierBy": "rule",
-    "enriched": true
   }
 ]
